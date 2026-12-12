@@ -1,0 +1,57 @@
+{
+  "mongodb": {
+    "requete": "db.trajets.find({ligne_id: 'T1', periode: 'pointe'})",
+    "avant_index": {
+      "plan": "COLLSCAN",
+      "executionTimeMillis": 0,
+      "totalDocsExamined": 900,
+      "nReturned": 112,
+      "client_ms": 1.575
+    },
+    "apres_index": {
+      "plan": "FETCH -> IXSCAN",
+      "executionTimeMillis": 2,
+      "totalDocsExamined": 150,
+      "nReturned": 112,
+      "client_ms": 3.009
+    },
+    "index_actifs_trajets": [
+      "_id_",
+      "trajet_id_1",
+      "station_depart_id_1",
+      "statut_1_periode_1",
+      "date_depart_-1",
+      "ligne_id_1"
+    ]
+  },
+  "neo4j": {
+    "comparaison_index_quartier": {
+      "requete": "MATCH (s:Station {quartier: 'Maârif'}) RETURN s.nom",
+      "avant_index": {
+        "operator_racine": "ProduceResults@neo4j",
+        "total_db_hits": 188,
+        "result_available_after_ms": 24
+      },
+      "apres_index": {
+        "operator_racine": "ProduceResults@neo4j",
+        "total_db_hits": 11,
+        "result_available_after_ms": 20
+      }
+    },
+    "explain_voisins_2_sauts": {
+      "operator_racine": "ProduceResults@neo4j",
+      "identifiers": [
+        "voisins_2_sauts"
+      ]
+    },
+    "profile_voisins_2_sauts": {
+      "resultat": [
+        {
+          "voisins_2_sauts": 24
+        }
+      ],
+      "total_db_hits": 355,
+      "result_available_after_ms": 5
+    }
+  }
+}

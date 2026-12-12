@@ -1,0 +1,834 @@
+[
+  {
+    "perturbation_id": "PRT_001",
+    "titre": "Incident voyageur — T1",
+    "type": "Incident voyageur",
+    "gravite": "moyenne",
+    "statut": "active",
+    "lignes_affectees": [
+      "T1"
+    ],
+    "stations_affectees": [
+      "ST_PLACE_NATIONS_UNIES"
+    ],
+    "date_debut": "2026-12-03T14:00:00+00:00",
+    "duree_estimee_min": 109,
+    "impact_capacite_pct": 25,
+    "source_donnee": "synthetique"
+  },
+  {
+    "perturbation_id": "PRT_002",
+    "titre": "Coupure d'alimentation électrique — T2",
+    "type": "Coupure d'alimentation électrique",
+    "gravite": "critique",
+    "statut": "active",
+    "lignes_affectees": [
+      "T2"
+    ],
+    "stations_affectees": [
+      "ST_PREFECTURE_AIN_SEBAA",
+      "ST_DERB_SULTAN",
+      "ST_ABDELMOUMEN",
+      "ST_PLACE_SRAGHNA"
+    ],
+    "date_debut": "2026-12-10T12:00:00+00:00",
+    "duree_estimee_min": 174,
+    "impact_capacite_pct": 100,
+    "source_donnee": "synthetique"
+  },
+  {
+    "perturbation_id": "PRT_003",
+    "titre": "Accident tiers sur plateforme — T3",
+    "type": "Accident tiers sur plateforme",
+    "gravite": "haute",
+    "statut": "active",
+    "lignes_affectees": [
+      "T3"
+    ],
+    "stations_affectees": [
+      "ST_GARAGE_ALLAL",
+      "ST_GARE_CASA_PORT",
+      "ST_PLACE_NATIONS_UNIES",
+      "ST_DERB_SULTAN"
+    ],
+    "date_debut": "2026-12-02T13:00:00+00:00",
+    "duree_estimee_min": 54,
+    "impact_capacite_pct": 25,
+    "source_donnee": "synthetique"
+  },
+  {
+    "perturbation_id": "PRT_004",
+    "titre": "Travaux de voirie — T4",
+    "type": "Travaux de voirie",
+    "gravite": "moyenne",
+    "statut": "active",
+    "lignes_affectees": [
+      "T4"
+    ],
+    "stations_affectees": [
+      "ST_CAMPUS_MOULAY_RACHID",
+      "ST_HAY_MOULAY_RACHID"
+    ],
+    "date_debut": "2026-12-07T16:00:00+00:00",
+    "duree_estimee_min": 144,
+    "impact_capacite_pct": 60,
+    "source_donnee": "synthetique"
+  },
+  {
+    "perturbation_id": "PRT_005",
+    "titre": "Incident technique rame — BW1",
+    "type": "Incident technique rame",
+    "gravite": "haute",
+    "statut": "active",
+    "lignes_affectees": [
+      "BW1"
+    ],
+    "stations_affectees": [
+      "ST_AIN_CHOCK",
+      "ST_OMAR_AL_KHIAM"
+    ],
+    "date_debut": "2026-12-10T07:00:00+00:00",
+    "duree_estimee_min": 62,
+    "impact_capacite_pct": 25,
+    "source_donnee": "synthetique"
+  },
+  {
+    "perturbation_id": "PRT_006",
+    "titre": "Incident technique rame — BW2",
+    "type": "Incident technique rame",
+    "gravite": "haute",
+    "statut": "active",
+    "lignes_affectees": [
+      "BW2"
+    ],
+    "stations_affectees": [
+      "ST_ERRAHMA_SUD",
+      "ST_SIDI_MAAROUF"
+    ],
+    "date_debut": "2026-12-09T16:00:00+00:00",
+    "duree_estimee_min": 41,
+    "impact_capacite_pct": 100,
+    "source_donnee": "synthetique"
+  },
+  {
+    "perturbation_id": "PRT_007",
+    "titre": "Accident tiers sur plateforme — T1",
+    "type": "Accident tiers sur plateforme",
+    "gravite": "haute",
+    "statut": "active",
+    "lignes_affectees": [
+      "T1"
+    ],
+    "stations_affectees": [
+      "ST_HAY_RAJA"
+    ],
+    "date_debut": "2026-12-10T14:00:00+00:00",
+    "duree_estimee_min": 180,
+    "impact_capacite_pct": 60,
+    "source_donnee": "synthetique"
+  },
+  {
+    "perturbation_id": "PRT_008",
+    "titre": "Coupure d'alimentation électrique — T2",
+    "type": "Coupure d'alimentation électrique",
+    "gravite": "critique",
+    "statut": "active",
+    "lignes_affectees": [
+      "T2"
+    ],
+    "stations_affectees": [
+      "ST_PLACE_SRAGHNA",
+      "ST_AEROPOLE",
+      "ST_SIDI_BERNOUSSI"
+    ],
+    "date_debut": "2026-12-03T09:00:00+00:00",
+    "duree_estimee_min": 35,
+    "impact_capacite_pct": 60,
+    "source_donnee": "synthetique"
+  },
+  {
+    "perturbation_id": "PRT_009",
+    "titre": "Affluence exceptionnelle — T3",
+    "type": "Affluence exceptionnelle",
+    "gravite": "moyenne",
+    "statut": "resolue",
+    "lignes_affectees": [
+      "T3"
+    ],
+    "stations_affectees": [
+      "ST_SBATA"
+    ],
+    "date_debut": "2026-12-06T18:00:00+00:00",
+    "duree_estimee_min": 62,
+    "impact_capacite_pct": 100,
+    "source_donnee": "synthetique"
+  },
+  {
+    "perturbation_id": "PRT_010",
+    "titre": "Incident voyageur — T4",
+    "type": "Incident voyageur",
+    "gravite": "moyenne",
+    "statut": "resolue",
+    "lignes_affectees": [
+      "T4"
+    ],
+    "stations_affectees": [
+      "ST_CAMPUS_MOULAY_RACHID"
+    ],
+    "date_debut": "2026-12-02T11:00:00+00:00",
+    "duree_estimee_min": 141,
+    "impact_capacite_pct": 60,
+    "source_donnee": "synthetique"
+  },
+  {
+    "perturbation_id": "PRT_011",
+    "titre": "Affluence exceptionnelle — BW1",
+    "type": "Affluence exceptionnelle",
+    "gravite": "moyenne",
+    "statut": "resolue",
+    "lignes_affectees": [
+      "BW1"
+    ],
+    "stations_affectees": [
+      "ST_CITE_DE_L_AIR",
+      "ST_SIDI_OTHMANE",
+      "ST_AIN_CHOCK",
+      "ST_OMAR_AL_KHIAM"
+    ],
+    "date_debut": "2026-12-03T17:00:00+00:00",
+    "duree_estimee_min": 37,
+    "impact_capacite_pct": 40,
+    "source_donnee": "synthetique"
+  },
+  {
+    "perturbation_id": "PRT_012",
+    "titre": "Condition météorologique dégradée — BW2",
+    "type": "Condition météorologique dégradée",
+    "gravite": "faible",
+    "statut": "resolue",
+    "lignes_affectees": [
+      "BW2"
+    ],
+    "stations_affectees": [
+      "ST_HAY_HASSANI",
+      "ST_OULFA",
+      "ST_ERRAHMA_CENTRE"
+    ],
+    "date_debut": "2026-12-01T09:00:00+00:00",
+    "duree_estimee_min": 15,
+    "impact_capacite_pct": 25,
+    "source_donnee": "synthetique"
+  },
+  {
+    "perturbation_id": "PRT_013",
+    "titre": "Incident voyageur — T1",
+    "type": "Incident voyageur",
+    "gravite": "moyenne",
+    "statut": "resolue",
+    "lignes_affectees": [
+      "T1"
+    ],
+    "stations_affectees": [
+      "ST_HAY_MOHAMMADI"
+    ],
+    "date_debut": "2026-12-01T19:00:00+00:00",
+    "duree_estimee_min": 101,
+    "impact_capacite_pct": 25,
+    "source_donnee": "synthetique"
+  },
+  {
+    "perturbation_id": "PRT_014",
+    "titre": "Accident tiers sur plateforme — T2",
+    "type": "Accident tiers sur plateforme",
+    "gravite": "haute",
+    "statut": "resolue",
+    "lignes_affectees": [
+      "T2"
+    ],
+    "stations_affectees": [
+      "ST_ANFA_PARK",
+      "ST_SIDI_BERNOUSSI",
+      "ST_EL_FIDA",
+      "ST_BD_GHANDI"
+    ],
+    "date_debut": "2026-12-07T08:00:00+00:00",
+    "duree_estimee_min": 23,
+    "impact_capacite_pct": 25,
+    "source_donnee": "synthetique"
+  },
+  {
+    "perturbation_id": "PRT_015",
+    "titre": "Travaux de voirie — T3",
+    "type": "Travaux de voirie",
+    "gravite": "moyenne",
+    "statut": "resolue",
+    "lignes_affectees": [
+      "T3"
+    ],
+    "stations_affectees": [
+      "ST_BOULEVARD_AL_QODS",
+      "ST_GARAGE_ALLAL"
+    ],
+    "date_debut": "2026-12-11T21:00:00+00:00",
+    "duree_estimee_min": 162,
+    "impact_capacite_pct": 80,
+    "source_donnee": "synthetique"
+  },
+  {
+    "perturbation_id": "PRT_016",
+    "titre": "Coupure d'alimentation électrique — T4",
+    "type": "Coupure d'alimentation électrique",
+    "gravite": "critique",
+    "statut": "resolue",
+    "lignes_affectees": [
+      "T4"
+    ],
+    "stations_affectees": [
+      "ST_MOHAMMED_ERRADI",
+      "ST_AL_FALAH",
+      "ST_OULED_ZIANE_EST"
+    ],
+    "date_debut": "2026-12-06T07:00:00+00:00",
+    "duree_estimee_min": 62,
+    "impact_capacite_pct": 100,
+    "source_donnee": "synthetique"
+  },
+  {
+    "perturbation_id": "PRT_017",
+    "titre": "Incident voyageur — BW1",
+    "type": "Incident voyageur",
+    "gravite": "moyenne",
+    "statut": "resolue",
+    "lignes_affectees": [
+      "BW1"
+    ],
+    "stations_affectees": [
+      "ST_AL_QODS",
+      "ST_CITE_DE_L_AIR"
+    ],
+    "date_debut": "2026-12-04T11:00:00+00:00",
+    "duree_estimee_min": 71,
+    "impact_capacite_pct": 60,
+    "source_donnee": "synthetique"
+  },
+  {
+    "perturbation_id": "PRT_018",
+    "titre": "Accident tiers sur plateforme — BW2",
+    "type": "Accident tiers sur plateforme",
+    "gravite": "haute",
+    "statut": "resolue",
+    "lignes_affectees": [
+      "BW2"
+    ],
+    "stations_affectees": [
+      "ST_ERRAHMA_CENTRE",
+      "ST_OULFA"
+    ],
+    "date_debut": "2026-12-07T10:00:00+00:00",
+    "duree_estimee_min": 30,
+    "impact_capacite_pct": 80,
+    "source_donnee": "synthetique"
+  },
+  {
+    "perturbation_id": "PRT_019",
+    "titre": "Incident technique rame — T1",
+    "type": "Incident technique rame",
+    "gravite": "haute",
+    "statut": "resolue",
+    "lignes_affectees": [
+      "T1"
+    ],
+    "stations_affectees": [
+      "ST_HAY_RAJA"
+    ],
+    "date_debut": "2026-12-01T15:00:00+00:00",
+    "duree_estimee_min": 171,
+    "impact_capacite_pct": 100,
+    "source_donnee": "synthetique"
+  },
+  {
+    "perturbation_id": "PRT_020",
+    "titre": "Affluence exceptionnelle — T2",
+    "type": "Affluence exceptionnelle",
+    "gravite": "moyenne",
+    "statut": "resolue",
+    "lignes_affectees": [
+      "T2"
+    ],
+    "stations_affectees": [
+      "ST_CARRIERES_CENTRALES"
+    ],
+    "date_debut": "2026-12-05T10:00:00+00:00",
+    "duree_estimee_min": 48,
+    "impact_capacite_pct": 80,
+    "source_donnee": "synthetique"
+  },
+  {
+    "perturbation_id": "PRT_021",
+    "titre": "Incident voyageur — T3",
+    "type": "Incident voyageur",
+    "gravite": "moyenne",
+    "statut": "resolue",
+    "lignes_affectees": [
+      "T3"
+    ],
+    "stations_affectees": [
+      "ST_GARE_CASA_PORT",
+      "ST_PLACE_DE_LA_VICTOIRE",
+      "ST_PLACE_NATIONS_UNIES",
+      "ST_DERB_SULTAN"
+    ],
+    "date_debut": "2026-12-04T08:00:00+00:00",
+    "duree_estimee_min": 159,
+    "impact_capacite_pct": 100,
+    "source_donnee": "synthetique"
+  },
+  {
+    "perturbation_id": "PRT_022",
+    "titre": "Incident technique rame — T4",
+    "type": "Incident technique rame",
+    "gravite": "haute",
+    "statut": "resolue",
+    "lignes_affectees": [
+      "T4"
+    ],
+    "stations_affectees": [
+      "ST_MERS_SULTAN",
+      "ST_AL_FALAH",
+      "ST_CAMPUS_MOULAY_RACHID",
+      "ST_GARE_CASA_VOYAGEURS"
+    ],
+    "date_debut": "2026-12-03T13:00:00+00:00",
+    "duree_estimee_min": 44,
+    "impact_capacite_pct": 60,
+    "source_donnee": "synthetique"
+  },
+  {
+    "perturbation_id": "PRT_023",
+    "titre": "Condition météorologique dégradée — BW1",
+    "type": "Condition météorologique dégradée",
+    "gravite": "faible",
+    "statut": "resolue",
+    "lignes_affectees": [
+      "BW1"
+    ],
+    "stations_affectees": [
+      "ST_CALIFORNIE",
+      "ST_AL_AZHAR",
+      "ST_LAYMOUNE"
+    ],
+    "date_debut": "2026-12-10T09:00:00+00:00",
+    "duree_estimee_min": 77,
+    "impact_capacite_pct": 40,
+    "source_donnee": "synthetique"
+  },
+  {
+    "perturbation_id": "PRT_024",
+    "titre": "Affluence exceptionnelle — BW2",
+    "type": "Affluence exceptionnelle",
+    "gravite": "moyenne",
+    "statut": "resolue",
+    "lignes_affectees": [
+      "BW2"
+    ],
+    "stations_affectees": [
+      "ST_LISSASFA",
+      "ST_HAY_HASSANI"
+    ],
+    "date_debut": "2026-12-08T18:00:00+00:00",
+    "duree_estimee_min": 84,
+    "impact_capacite_pct": 25,
+    "source_donnee": "synthetique"
+  },
+  {
+    "perturbation_id": "PRT_025",
+    "titre": "Incident technique rame — T1",
+    "type": "Incident technique rame",
+    "gravite": "haute",
+    "statut": "resolue",
+    "lignes_affectees": [
+      "T1"
+    ],
+    "stations_affectees": [
+      "ST_LES_HOPITAUX",
+      "ST_ACHOUHADA",
+      "ST_HASSAN_II",
+      "ST_PLACE_AL_YASSIR"
+    ],
+    "date_debut": "2026-12-12T10:00:00+00:00",
+    "duree_estimee_min": 136,
+    "impact_capacite_pct": 40,
+    "source_donnee": "synthetique"
+  },
+  {
+    "perturbation_id": "PRT_026",
+    "titre": "Affluence exceptionnelle — T2",
+    "type": "Affluence exceptionnelle",
+    "gravite": "moyenne",
+    "statut": "resolue",
+    "lignes_affectees": [
+      "T2"
+    ],
+    "stations_affectees": [
+      "ST_CARRIERES_CENTRALES",
+      "ST_AEROPOLE",
+      "ST_EL_FIDA"
+    ],
+    "date_debut": "2026-12-12T14:00:00+00:00",
+    "duree_estimee_min": 128,
+    "impact_capacite_pct": 60,
+    "source_donnee": "synthetique"
+  },
+  {
+    "perturbation_id": "PRT_027",
+    "titre": "Condition météorologique dégradée — T3",
+    "type": "Condition météorologique dégradée",
+    "gravite": "faible",
+    "statut": "resolue",
+    "lignes_affectees": [
+      "T3"
+    ],
+    "stations_affectees": [
+      "ST_BEN_M_SICK",
+      "ST_SBATA",
+      "ST_GARAGE_ALLAL",
+      "ST_BOULEVARD_AL_QODS"
+    ],
+    "date_debut": "2026-12-10T08:00:00+00:00",
+    "duree_estimee_min": 69,
+    "impact_capacite_pct": 100,
+    "source_donnee": "synthetique"
+  },
+  {
+    "perturbation_id": "PRT_028",
+    "titre": "Incident voyageur — T4",
+    "type": "Incident voyageur",
+    "gravite": "moyenne",
+    "statut": "resolue",
+    "lignes_affectees": [
+      "T4"
+    ],
+    "stations_affectees": [
+      "ST_MOHAMMED_ERRADI",
+      "ST_GARE_CASA_VOYAGEURS"
+    ],
+    "date_debut": "2026-12-02T19:00:00+00:00",
+    "duree_estimee_min": 178,
+    "impact_capacite_pct": 25,
+    "source_donnee": "synthetique"
+  },
+  {
+    "perturbation_id": "PRT_029",
+    "titre": "Condition météorologique dégradée — BW1",
+    "type": "Condition météorologique dégradée",
+    "gravite": "faible",
+    "statut": "resolue",
+    "lignes_affectees": [
+      "BW1"
+    ],
+    "stations_affectees": [
+      "ST_AL_QODS",
+      "ST_SALMIA_2"
+    ],
+    "date_debut": "2026-12-12T19:00:00+00:00",
+    "duree_estimee_min": 147,
+    "impact_capacite_pct": 25,
+    "source_donnee": "synthetique"
+  },
+  {
+    "perturbation_id": "PRT_030",
+    "titre": "Coupure d'alimentation électrique — BW2",
+    "type": "Coupure d'alimentation électrique",
+    "gravite": "critique",
+    "statut": "resolue",
+    "lignes_affectees": [
+      "BW2"
+    ],
+    "stations_affectees": [
+      "ST_OMAR_AL_KHIAM",
+      "ST_EL_HAJEB",
+      "ST_ERRAHMA_CENTRE"
+    ],
+    "date_debut": "2026-12-05T08:00:00+00:00",
+    "duree_estimee_min": 102,
+    "impact_capacite_pct": 80,
+    "source_donnee": "synthetique"
+  },
+  {
+    "perturbation_id": "PRT_031",
+    "titre": "Accident tiers sur plateforme — T1",
+    "type": "Accident tiers sur plateforme",
+    "gravite": "haute",
+    "statut": "resolue",
+    "lignes_affectees": [
+      "T1"
+    ],
+    "stations_affectees": [
+      "ST_MARCHE_CENTRAL",
+      "ST_FACULTES",
+      "ST_HAY_MOHAMMADI",
+      "ST_HOPITAL_AL_MANSOUR"
+    ],
+    "date_debut": "2026-12-06T12:00:00+00:00",
+    "duree_estimee_min": 100,
+    "impact_capacite_pct": 60,
+    "source_donnee": "synthetique"
+  },
+  {
+    "perturbation_id": "PRT_032",
+    "titre": "Incident voyageur — T2",
+    "type": "Incident voyageur",
+    "gravite": "moyenne",
+    "statut": "resolue",
+    "lignes_affectees": [
+      "T2"
+    ],
+    "stations_affectees": [
+      "ST_BEAUSEJOUR"
+    ],
+    "date_debut": "2026-12-08T12:00:00+00:00",
+    "duree_estimee_min": 94,
+    "impact_capacite_pct": 40,
+    "source_donnee": "synthetique"
+  },
+  {
+    "perturbation_id": "PRT_033",
+    "titre": "Travaux de voirie — T3",
+    "type": "Travaux de voirie",
+    "gravite": "moyenne",
+    "statut": "resolue",
+    "lignes_affectees": [
+      "T3"
+    ],
+    "stations_affectees": [
+      "ST_HAY_EL_WAHDA",
+      "ST_IDRISSIA"
+    ],
+    "date_debut": "2026-12-06T11:00:00+00:00",
+    "duree_estimee_min": 126,
+    "impact_capacite_pct": 40,
+    "source_donnee": "synthetique"
+  },
+  {
+    "perturbation_id": "PRT_034",
+    "titre": "Affluence exceptionnelle — T4",
+    "type": "Affluence exceptionnelle",
+    "gravite": "moyenne",
+    "statut": "resolue",
+    "lignes_affectees": [
+      "T4"
+    ],
+    "stations_affectees": [
+      "ST_CAMPUS_MOULAY_RACHID",
+      "ST_GARE_CASA_VOYAGEURS",
+      "ST_PARC_DE_LA_LIGUE_ARABE"
+    ],
+    "date_debut": "2026-12-03T19:00:00+00:00",
+    "duree_estimee_min": 54,
+    "impact_capacite_pct": 40,
+    "source_donnee": "synthetique"
+  },
+  {
+    "perturbation_id": "PRT_035",
+    "titre": "Condition météorologique dégradée — BW1",
+    "type": "Condition météorologique dégradée",
+    "gravite": "faible",
+    "statut": "resolue",
+    "lignes_affectees": [
+      "BW1"
+    ],
+    "stations_affectees": [
+      "ST_LAYMOUNE",
+      "ST_SALMIA_1"
+    ],
+    "date_debut": "2026-12-12T18:00:00+00:00",
+    "duree_estimee_min": 63,
+    "impact_capacite_pct": 60,
+    "source_donnee": "synthetique"
+  },
+  {
+    "perturbation_id": "PRT_036",
+    "titre": "Accident tiers sur plateforme — BW2",
+    "type": "Accident tiers sur plateforme",
+    "gravite": "haute",
+    "statut": "resolue",
+    "lignes_affectees": [
+      "BW2"
+    ],
+    "stations_affectees": [
+      "ST_OULFA",
+      "ST_OMAR_AL_KHIAM",
+      "ST_EL_HAJEB",
+      "ST_LISSASFA"
+    ],
+    "date_debut": "2026-12-12T15:00:00+00:00",
+    "duree_estimee_min": 107,
+    "impact_capacite_pct": 40,
+    "source_donnee": "synthetique"
+  },
+  {
+    "perturbation_id": "PRT_037",
+    "titre": "Affluence exceptionnelle — T1",
+    "type": "Affluence exceptionnelle",
+    "gravite": "moyenne",
+    "statut": "resolue",
+    "lignes_affectees": [
+      "T1"
+    ],
+    "stations_affectees": [
+      "ST_PANORAMIQUE"
+    ],
+    "date_debut": "2026-12-09T19:00:00+00:00",
+    "duree_estimee_min": 80,
+    "impact_capacite_pct": 25,
+    "source_donnee": "synthetique"
+  },
+  {
+    "perturbation_id": "PRT_038",
+    "titre": "Condition météorologique dégradée — T2",
+    "type": "Condition météorologique dégradée",
+    "gravite": "faible",
+    "statut": "resolue",
+    "lignes_affectees": [
+      "T2"
+    ],
+    "stations_affectees": [
+      "ST_CARRIERES_CENTRALES",
+      "ST_SIDI_BERNOUSSI"
+    ],
+    "date_debut": "2026-12-07T07:00:00+00:00",
+    "duree_estimee_min": 111,
+    "impact_capacite_pct": 100,
+    "source_donnee": "synthetique"
+  },
+  {
+    "perturbation_id": "PRT_039",
+    "titre": "Condition météorologique dégradée — T3",
+    "type": "Condition météorologique dégradée",
+    "gravite": "faible",
+    "statut": "resolue",
+    "lignes_affectees": [
+      "T3"
+    ],
+    "stations_affectees": [
+      "ST_BOULEVARD_AL_QODS",
+      "ST_IDRISSIA",
+      "ST_BEN_M_SICK",
+      "ST_HAY_SALAMA"
+    ],
+    "date_debut": "2026-12-11T08:00:00+00:00",
+    "duree_estimee_min": 17,
+    "impact_capacite_pct": 80,
+    "source_donnee": "synthetique"
+  },
+  {
+    "perturbation_id": "PRT_040",
+    "titre": "Incident voyageur — T4",
+    "type": "Incident voyageur",
+    "gravite": "moyenne",
+    "statut": "resolue",
+    "lignes_affectees": [
+      "T4"
+    ],
+    "stations_affectees": [
+      "ST_PLACE_DE_LA_VICTOIRE",
+      "ST_IBN_TACHFINE",
+      "ST_MOHAMMED_ERRADI",
+      "ST_OULED_ZIANE_EST"
+    ],
+    "date_debut": "2026-12-04T14:00:00+00:00",
+    "duree_estimee_min": 37,
+    "impact_capacite_pct": 100,
+    "source_donnee": "synthetique"
+  },
+  {
+    "perturbation_id": "PRT_041",
+    "titre": "Incident technique rame — BW1",
+    "type": "Incident technique rame",
+    "gravite": "haute",
+    "statut": "resolue",
+    "lignes_affectees": [
+      "BW1"
+    ],
+    "stations_affectees": [
+      "ST_SIDI_OTHMANE",
+      "ST_LAYMOUNE",
+      "ST_SALMIA_1",
+      "ST_TADDART"
+    ],
+    "date_debut": "2026-12-02T11:00:00+00:00",
+    "duree_estimee_min": 99,
+    "impact_capacite_pct": 25,
+    "source_donnee": "synthetique"
+  },
+  {
+    "perturbation_id": "PRT_042",
+    "titre": "Accident tiers sur plateforme — BW2",
+    "type": "Accident tiers sur plateforme",
+    "gravite": "haute",
+    "statut": "resolue",
+    "lignes_affectees": [
+      "BW2"
+    ],
+    "stations_affectees": [
+      "ST_SIDI_MAAROUF"
+    ],
+    "date_debut": "2026-12-06T09:00:00+00:00",
+    "duree_estimee_min": 20,
+    "impact_capacite_pct": 60,
+    "source_donnee": "synthetique"
+  },
+  {
+    "perturbation_id": "PRT_043",
+    "titre": "Coupure d'alimentation électrique — T1",
+    "type": "Coupure d'alimentation électrique",
+    "gravite": "critique",
+    "statut": "resolue",
+    "lignes_affectees": [
+      "T1"
+    ],
+    "stations_affectees": [
+      "ST_HASSAN_II",
+      "ST_HOPITAL_AL_MANSOUR"
+    ],
+    "date_debut": "2026-12-08T07:00:00+00:00",
+    "duree_estimee_min": 17,
+    "impact_capacite_pct": 25,
+    "source_donnee": "synthetique"
+  },
+  {
+    "perturbation_id": "PRT_044",
+    "titre": "Condition météorologique dégradée — T2",
+    "type": "Condition météorologique dégradée",
+    "gravite": "faible",
+    "statut": "resolue",
+    "lignes_affectees": [
+      "T2"
+    ],
+    "stations_affectees": [
+      "ST_LIDO",
+      "ST_SIDI_ABDERRAHMANE"
+    ],
+    "date_debut": "2026-12-04T10:00:00+00:00",
+    "duree_estimee_min": 25,
+    "impact_capacite_pct": 80,
+    "source_donnee": "synthetique"
+  },
+  {
+    "perturbation_id": "PRT_045",
+    "titre": "Incident technique rame — T3",
+    "type": "Incident technique rame",
+    "gravite": "haute",
+    "statut": "resolue",
+    "lignes_affectees": [
+      "T3"
+    ],
+    "stations_affectees": [
+      "ST_DERB_SULTAN"
+    ],
+    "date_debut": "2026-12-05T07:00:00+00:00",
+    "duree_estimee_min": 33,
+    "impact_capacite_pct": 100,
+    "source_donnee": "synthetique"
+  }
+]

@@ -1,0 +1,895 @@
+{
+  "q1_stations_par_mode": {
+    "titre": "Nombre de stations et fréquentation par mode de transport",
+    "type": "aggregation",
+    "data": [
+      {
+        "_id": "Tramway",
+        "nombre_stations": 75,
+        "frequentation_totale_jour": 425362
+      },
+      {
+        "_id": "Busway",
+        "nombre_stations": 19,
+        "frequentation_totale_jour": 82037
+      }
+    ]
+  },
+  "q2_lignes_par_mode": {
+    "titre": "Nombre de lignes et longueur cumulée par mode",
+    "type": "aggregation",
+    "data": [
+      {
+        "_id": "Tramway",
+        "nombre_lignes": 4,
+        "longueur_totale_km": 75.5,
+        "capacite_moyenne": 600.0
+      },
+      {
+        "_id": "Busway",
+        "nombre_lignes": 2,
+        "longueur_totale_km": 24.5,
+        "capacite_moyenne": 160.0
+      }
+    ]
+  },
+  "q3_repartition_perturbations": {
+    "titre": "Répartition des perturbations par gravité et statut",
+    "type": "aggregation",
+    "data": [
+      {
+        "_id": {
+          "gravite": "moyenne",
+          "statut": "resolue"
+        },
+        "nombre": 16,
+        "duree_moyenne_min": 97.625
+      },
+      {
+        "_id": {
+          "gravite": "haute",
+          "statut": "resolue"
+        },
+        "nombre": 10,
+        "duree_moyenne_min": 76.3
+      },
+      {
+        "_id": {
+          "gravite": "faible",
+          "statut": "resolue"
+        },
+        "nombre": 8,
+        "duree_moyenne_min": 65.5
+      },
+      {
+        "_id": {
+          "gravite": "haute",
+          "statut": "active"
+        },
+        "nombre": 4,
+        "duree_moyenne_min": 84.25
+      },
+      {
+        "_id": {
+          "gravite": "critique",
+          "statut": "resolue"
+        },
+        "nombre": 3,
+        "duree_moyenne_min": 60.333333333333336
+      },
+      {
+        "_id": {
+          "gravite": "moyenne",
+          "statut": "active"
+        },
+        "nombre": 2,
+        "duree_moyenne_min": 126.5
+      },
+      {
+        "_id": {
+          "gravite": "critique",
+          "statut": "active"
+        },
+        "nombre": 2,
+        "duree_moyenne_min": 104.5
+      }
+    ]
+  },
+  "q4_top_stations_frequentation": {
+    "titre": "Top 10 des stations les plus fréquentées (estimation/jour)",
+    "type": "find",
+    "data": [
+      {
+        "station_id": "ST_DERB_SULTAN",
+        "nom": "Derb Sultan",
+        "quartier": "Derb Sultan",
+        "lignes": [
+          "T2",
+          "T3"
+        ],
+        "modes": [
+          "Tramway"
+        ],
+        "frequentation_estimee_jour": 12589
+      },
+      {
+        "station_id": "ST_PLACE_NATIONS_UNIES",
+        "nom": "Place Nations Unies",
+        "quartier": "Centre-Ville",
+        "lignes": [
+          "T1",
+          "T3"
+        ],
+        "modes": [
+          "Tramway"
+        ],
+        "frequentation_estimee_jour": 12091
+      },
+      {
+        "station_id": "ST_GARE_CASA_VOYAGEURS",
+        "nom": "Gare Casa Voyageurs",
+        "quartier": "Belvédère",
+        "lignes": [
+          "T1",
+          "T4"
+        ],
+        "modes": [
+          "Tramway"
+        ],
+        "frequentation_estimee_jour": 12078
+      },
+      {
+        "station_id": "ST_ABDELMOUMEN",
+        "nom": "Abdelmoumen",
+        "quartier": "Maârif",
+        "lignes": [
+          "T1",
+          "T2"
+        ],
+        "modes": [
+          "Tramway"
+        ],
+        "frequentation_estimee_jour": 11954
+      },
+      {
+        "station_id": "ST_HAY_HASSANI",
+        "nom": "Hay Hassani",
+        "quartier": "Hay Hassani",
+        "lignes": [
+          "T2",
+          "BW2"
+        ],
+        "modes": [
+          "Tramway",
+          "Busway"
+        ],
+        "frequentation_estimee_jour": 10654
+      },
+      {
+        "station_id": "ST_LISSASFA",
+        "nom": "Lissasfa",
+        "quartier": "Lissasfa",
+        "lignes": [
+          "T1",
+          "BW2"
+        ],
+        "modes": [
+          "Tramway",
+          "Busway"
+        ],
+        "frequentation_estimee_jour": 10306
+      },
+      {
+        "station_id": "ST_CITE_DE_L_AIR",
+        "nom": "Cité de l'Air",
+        "quartier": "Sidi Maârouf",
+        "lignes": [
+          "T1",
+          "BW1"
+        ],
+        "modes": [
+          "Tramway",
+          "Busway"
+        ],
+        "frequentation_estimee_jour": 9959
+      },
+      {
+        "station_id": "ST_PLACE_DE_LA_VICTOIRE",
+        "nom": "Place de la Victoire",
+        "quartier": "Mers Sultan",
+        "lignes": [
+          "T3",
+          "T4"
+        ],
+        "modes": [
+          "Tramway"
+        ],
+        "frequentation_estimee_jour": 9641
+      },
+      {
+        "station_id": "ST_OMAR_AL_KHIAM",
+        "nom": "Omar Al Khiam",
+        "quartier": "Beauséjour",
+        "lignes": [
+          "BW1",
+          "BW2"
+        ],
+        "modes": [
+          "Busway"
+        ],
+        "frequentation_estimee_jour": 8942
+      },
+      {
+        "station_id": "ST_GARE_CASA_PORT",
+        "nom": "Gare Casa Port",
+        "quartier": "Centre-Ville",
+        "lignes": [
+          "T3"
+        ],
+        "modes": [
+          "Tramway"
+        ],
+        "frequentation_estimee_jour": 7636
+      }
+    ]
+  },
+  "q5_analyse_trajets_par_ligne": {
+    "titre": "Statistiques des trajets par ligne",
+    "type": "aggregation",
+    "data": [
+      {
+        "_id": "BW2",
+        "nombre_trajets": 150,
+        "duree_moyenne_min": 22.293333333333333,
+        "distance_moyenne_km": 6.800466666666667,
+        "passagers_moyens": 101.72,
+        "retard_moyen_min": 0.24666666666666667
+      },
+      {
+        "_id": "T4",
+        "nombre_trajets": 150,
+        "duree_moyenne_min": 19.54,
+        "distance_moyenne_km": 5.179600000000001,
+        "passagers_moyens": 341.22,
+        "retard_moyen_min": 0.74
+      },
+      {
+        "_id": "T1",
+        "nombre_trajets": 150,
+        "duree_moyenne_min": 27.013333333333332,
+        "distance_moyenne_km": 5.954466666666667,
+        "passagers_moyens": 309.86,
+        "retard_moyen_min": 0.9133333333333333
+      },
+      {
+        "_id": "BW1",
+        "nombre_trajets": 150,
+        "duree_moyenne_min": 14.286666666666667,
+        "distance_moyenne_km": 3.773066666666667,
+        "passagers_moyens": 95.68,
+        "retard_moyen_min": 0.6066666666666667
+      },
+      {
+        "_id": "T2",
+        "nombre_trajets": 150,
+        "duree_moyenne_min": 34.526666666666664,
+        "distance_moyenne_km": 9.065466666666666,
+        "passagers_moyens": 316.26666666666665,
+        "retard_moyen_min": 0.72
+      },
+      {
+        "_id": "T3",
+        "nombre_trajets": 150,
+        "duree_moyenne_min": 22.82,
+        "distance_moyenne_km": 6.2157333333333336,
+        "passagers_moyens": 318.3066666666667,
+        "retard_moyen_min": 0.32666666666666666
+      }
+    ]
+  },
+  "q6_stations_proches_centre": {
+    "titre": "Stations dans un rayon de 2 km autour de Place Nations Unies",
+    "type": "geospatial",
+    "data": [
+      {
+        "station_id": "ST_BD_MOHAMMED_VI",
+        "nom": "Bd Mohammed VI",
+        "quartier": "Mers Sultan",
+        "lignes": [
+          "T3"
+        ]
+      },
+      {
+        "station_id": "ST_MARCHE_CENTRAL",
+        "nom": "Marché Central",
+        "quartier": "Centre-Ville",
+        "lignes": [
+          "T1"
+        ]
+      },
+      {
+        "station_id": "ST_MOHAMMED_DIOURI",
+        "nom": "Mohammed Diouri",
+        "quartier": "Centre-Ville",
+        "lignes": [
+          "T1"
+        ]
+      },
+      {
+        "station_id": "ST_PLACE_DE_LA_VICTOIRE",
+        "nom": "Place de la Victoire",
+        "quartier": "Mers Sultan",
+        "lignes": [
+          "T3",
+          "T4"
+        ]
+      },
+      {
+        "station_id": "ST_PLACE_NATIONS_UNIES",
+        "nom": "Place Nations Unies",
+        "quartier": "Centre-Ville",
+        "lignes": [
+          "T1",
+          "T3"
+        ]
+      },
+      {
+        "station_id": "ST_LA_RESISTANCE",
+        "nom": "La Résistance",
+        "quartier": "Centre-Ville",
+        "lignes": [
+          "T1"
+        ]
+      },
+      {
+        "station_id": "ST_PARC_DE_LA_LIGUE_ARABE",
+        "nom": "Parc de la Ligue Arabe",
+        "quartier": "Centre-Ville",
+        "lignes": [
+          "T4"
+        ]
+      },
+      {
+        "station_id": "ST_PLACE_MOHAMMED_V",
+        "nom": "Place Mohammed V",
+        "quartier": "Centre-Ville",
+        "lignes": [
+          "T1"
+        ]
+      },
+      {
+        "station_id": "ST_GARE_CASA_PORT",
+        "nom": "Gare Casa Port",
+        "quartier": "Centre-Ville",
+        "lignes": [
+          "T3"
+        ]
+      },
+      {
+        "station_id": "ST_MERS_SULTAN",
+        "nom": "Mers Sultan",
+        "quartier": "Mers Sultan",
+        "lignes": [
+          "T4"
+        ]
+      },
+      {
+        "station_id": "ST_PLACE_AL_YASSIR",
+        "nom": "Place Al Yassir",
+        "quartier": "Belvédère",
+        "lignes": [
+          "T1"
+        ]
+      },
+      {
+        "station_id": "ST_HASSAN_II",
+        "nom": "Hassan II",
+        "quartier": "Gauthier",
+        "lignes": [
+          "T1"
+        ]
+      },
+      {
+        "station_id": "ST_GARE_CASA_VOYAGEURS",
+        "nom": "Gare Casa Voyageurs",
+        "quartier": "Belvédère",
+        "lignes": [
+          "T1",
+          "T4"
+        ]
+      },
+      {
+        "station_id": "ST_LES_HOPITAUX",
+        "nom": "Les Hôpitaux",
+        "quartier": "Quartier des Hôpitaux",
+        "lignes": [
+          "T1"
+        ]
+      }
+    ]
+  },
+  "q7_trajets_pointe_vs_creuse": {
+    "titre": "Comparaison des trajets en heure de pointe vs heure creuse",
+    "type": "aggregation",
+    "data": [
+      {
+        "_id": {
+          "periode": "creuse",
+          "mode": "Tramway"
+        },
+        "nombre_trajets": 143,
+        "duree_moyenne_min": 27.88111888111888,
+        "passagers_moyens": 307.34265734265733
+      },
+      {
+        "_id": {
+          "periode": "creuse",
+          "mode": "Busway"
+        },
+        "nombre_trajets": 65,
+        "duree_moyenne_min": 18.153846153846153,
+        "passagers_moyens": 93.96923076923076
+      },
+      {
+        "_id": {
+          "periode": "pointe",
+          "mode": "Busway"
+        },
+        "nombre_trajets": 235,
+        "duree_moyenne_min": 18.327659574468086,
+        "passagers_moyens": 100.00851063829788
+      },
+      {
+        "_id": {
+          "periode": "pointe",
+          "mode": "Tramway"
+        },
+        "nombre_trajets": 457,
+        "duree_moyenne_min": 25.37855579868709,
+        "passagers_moyens": 325.81619256017507
+      }
+    ]
+  },
+  "q8_perturbations_par_ligne": {
+    "titre": "Impact cumulé des perturbations par ligne",
+    "type": "aggregation",
+    "data": [
+      {
+        "_id": "T1",
+        "nombre_perturbations": 8,
+        "duree_totale_min": 894,
+        "impact_moyen_pct": 45.0
+      },
+      {
+        "_id": "T2",
+        "nombre_perturbations": 8,
+        "duree_totale_min": 638,
+        "impact_moyen_pct": 68.125
+      },
+      {
+        "_id": "T3",
+        "nombre_perturbations": 8,
+        "duree_totale_min": 682,
+        "impact_moyen_pct": 78.125
+      },
+      {
+        "_id": "T4",
+        "nombre_perturbations": 7,
+        "duree_totale_min": 660,
+        "impact_moyen_pct": 63.57142857142857
+      },
+      {
+        "_id": "BW2",
+        "nombre_perturbations": 7,
+        "duree_totale_min": 399,
+        "impact_moyen_pct": 58.57142857142857
+      },
+      {
+        "_id": "BW1",
+        "nombre_perturbations": 7,
+        "duree_totale_min": 556,
+        "impact_moyen_pct": 39.285714285714285
+      }
+    ]
+  },
+  "q9_poles_correspondance": {
+    "titre": "Pôles de correspondance multi-lignes à Casablanca",
+    "type": "find",
+    "data": [
+      {
+        "station_id": "ST_GARE_CASA_VOYAGEURS",
+        "nom": "Gare Casa Voyageurs",
+        "quartier": "Belvédère",
+        "lignes": [
+          "T1",
+          "T4"
+        ],
+        "modes": [
+          "Tramway"
+        ]
+      },
+      {
+        "station_id": "ST_PLACE_NATIONS_UNIES",
+        "nom": "Place Nations Unies",
+        "quartier": "Centre-Ville",
+        "lignes": [
+          "T1",
+          "T3"
+        ],
+        "modes": [
+          "Tramway"
+        ]
+      },
+      {
+        "station_id": "ST_ABDELMOUMEN",
+        "nom": "Abdelmoumen",
+        "quartier": "Maârif",
+        "lignes": [
+          "T1",
+          "T2"
+        ],
+        "modes": [
+          "Tramway"
+        ]
+      },
+      {
+        "station_id": "ST_CITE_DE_L_AIR",
+        "nom": "Cité de l'Air",
+        "quartier": "Sidi Maârouf",
+        "lignes": [
+          "T1",
+          "BW1"
+        ],
+        "modes": [
+          "Tramway",
+          "Busway"
+        ]
+      },
+      {
+        "station_id": "ST_LISSASFA",
+        "nom": "Lissasfa",
+        "quartier": "Lissasfa",
+        "lignes": [
+          "T1",
+          "BW2"
+        ],
+        "modes": [
+          "Tramway",
+          "Busway"
+        ]
+      },
+      {
+        "station_id": "ST_HAY_HASSANI",
+        "nom": "Hay Hassani",
+        "quartier": "Hay Hassani",
+        "lignes": [
+          "T2",
+          "BW2"
+        ],
+        "modes": [
+          "Tramway",
+          "Busway"
+        ]
+      },
+      {
+        "station_id": "ST_DERB_SULTAN",
+        "nom": "Derb Sultan",
+        "quartier": "Derb Sultan",
+        "lignes": [
+          "T2",
+          "T3"
+        ],
+        "modes": [
+          "Tramway"
+        ]
+      },
+      {
+        "station_id": "ST_PLACE_DE_LA_VICTOIRE",
+        "nom": "Place de la Victoire",
+        "quartier": "Mers Sultan",
+        "lignes": [
+          "T3",
+          "T4"
+        ],
+        "modes": [
+          "Tramway"
+        ]
+      },
+      {
+        "station_id": "ST_OMAR_AL_KHIAM",
+        "nom": "Omar Al Khiam",
+        "quartier": "Beauséjour",
+        "lignes": [
+          "BW1",
+          "BW2"
+        ],
+        "modes": [
+          "Busway"
+        ]
+      }
+    ]
+  },
+  "q10_couverture_quartiers": {
+    "titre": "Top 12 des quartiers les mieux desservis",
+    "type": "aggregation",
+    "data": [
+      {
+        "_id": "Centre-Ville",
+        "nombre_stations": 7,
+        "lignes_presentes": [
+          [
+            "T4"
+          ],
+          [
+            "T1",
+            "T3"
+          ],
+          [
+            "T3"
+          ],
+          [
+            "T1"
+          ]
+        ]
+      },
+      {
+        "_id": "Hay Mohammadi",
+        "nombre_stations": 6,
+        "lignes_presentes": [
+          [
+            "T2"
+          ],
+          [
+            "T1"
+          ]
+        ]
+      },
+      {
+        "_id": "Sidi Moumen",
+        "nombre_stations": 6,
+        "lignes_presentes": [
+          [
+            "T1"
+          ]
+        ]
+      },
+      {
+        "_id": "Moulay Rachid",
+        "nombre_stations": 6,
+        "lignes_presentes": [
+          [
+            "T3"
+          ],
+          [
+            "T4"
+          ]
+        ]
+      },
+      {
+        "_id": "Maârif",
+        "nombre_stations": 5,
+        "lignes_presentes": [
+          [
+            "T2"
+          ],
+          [
+            "T1",
+            "T2"
+          ]
+        ]
+      },
+      {
+        "_id": "Sidi Maârouf",
+        "nombre_stations": 5,
+        "lignes_presentes": [
+          [
+            "BW2"
+          ],
+          [
+            "T1"
+          ],
+          [
+            "T1",
+            "BW1"
+          ]
+        ]
+      },
+      {
+        "_id": "Hay Hassani",
+        "nombre_stations": 5,
+        "lignes_presentes": [
+          [
+            "T2",
+            "BW2"
+          ],
+          [
+            "BW1"
+          ],
+          [
+            "T2"
+          ],
+          [
+            "BW2"
+          ]
+        ]
+      },
+      {
+        "_id": "Mers Sultan",
+        "nombre_stations": 4,
+        "lignes_presentes": [
+          [
+            "T2"
+          ],
+          [
+            "T3",
+            "T4"
+          ],
+          [
+            "T4"
+          ],
+          [
+            "T3"
+          ]
+        ]
+      },
+      {
+        "_id": "Ain Diab",
+        "nombre_stations": 4,
+        "lignes_presentes": [
+          [
+            "T2"
+          ]
+        ]
+      },
+      {
+        "_id": "Ben M'Sick",
+        "nombre_stations": 4,
+        "lignes_presentes": [
+          [
+            "T3"
+          ],
+          [
+            "T4"
+          ]
+        ]
+      },
+      {
+        "_id": "Roches Noires",
+        "nombre_stations": 4,
+        "lignes_presentes": [
+          [
+            "T1"
+          ],
+          [
+            "T4"
+          ]
+        ]
+      },
+      {
+        "_id": "Anfa",
+        "nombre_stations": 3,
+        "lignes_presentes": [
+          [
+            "T2"
+          ]
+        ]
+      }
+    ]
+  },
+  "q11_perturbations_avec_details_lignes": {
+    "titre": "Perturbations actives jointes aux lignes ($lookup)",
+    "type": "aggregation",
+    "data": [
+      {
+        "perturbation_id": "PRT_002",
+        "titre": "Coupure d'alimentation électrique — T2",
+        "gravite": "critique",
+        "ligne_id": "T2",
+        "mode": "Tramway",
+        "capacite_vehicule": 600
+      },
+      {
+        "perturbation_id": "PRT_008",
+        "titre": "Coupure d'alimentation électrique — T2",
+        "gravite": "critique",
+        "ligne_id": "T2",
+        "mode": "Tramway",
+        "capacite_vehicule": 600
+      },
+      {
+        "perturbation_id": "PRT_003",
+        "titre": "Accident tiers sur plateforme — T3",
+        "gravite": "haute",
+        "ligne_id": "T3",
+        "mode": "Tramway",
+        "capacite_vehicule": 600
+      },
+      {
+        "perturbation_id": "PRT_005",
+        "titre": "Incident technique rame — BW1",
+        "gravite": "haute",
+        "ligne_id": "BW1",
+        "mode": "Busway",
+        "capacite_vehicule": 160
+      },
+      {
+        "perturbation_id": "PRT_006",
+        "titre": "Incident technique rame — BW2",
+        "gravite": "haute",
+        "ligne_id": "BW2",
+        "mode": "Busway",
+        "capacite_vehicule": 160
+      },
+      {
+        "perturbation_id": "PRT_007",
+        "titre": "Accident tiers sur plateforme — T1",
+        "gravite": "haute",
+        "ligne_id": "T1",
+        "mode": "Tramway",
+        "capacite_vehicule": 600
+      },
+      {
+        "perturbation_id": "PRT_001",
+        "titre": "Incident voyageur — T1",
+        "gravite": "moyenne",
+        "ligne_id": "T1",
+        "mode": "Tramway",
+        "capacite_vehicule": 600
+      },
+      {
+        "perturbation_id": "PRT_004",
+        "titre": "Travaux de voirie — T4",
+        "gravite": "moyenne",
+        "ligne_id": "T4",
+        "mode": "Tramway",
+        "capacite_vehicule": 600
+      }
+    ]
+  },
+  "q12_synthese_multifacettes_trajets": {
+    "titre": "Synthèse multi-facettes des trajets ($facet)",
+    "type": "aggregation",
+    "data": [
+      {
+        "par_mode": [
+          {
+            "_id": "Tramway",
+            "total": 600,
+            "duree_moy": 25.975
+          },
+          {
+            "_id": "Busway",
+            "total": 300,
+            "duree_moy": 18.29
+          }
+        ],
+        "par_statut": [
+          {
+            "_id": "termine",
+            "total": 752
+          },
+          {
+            "_id": "en_cours",
+            "total": 83
+          },
+          {
+            "_id": "retarde",
+            "total": 65
+          }
+        ],
+        "par_periode": [
+          {
+            "_id": "creuse",
+            "total": 208,
+            "passagers_moy": 240.66346153846155
+          },
+          {
+            "_id": "pointe",
+            "total": 692,
+            "passagers_moy": 249.13294797687863
+          }
+        ]
+      }
+    ]
+  }
+}

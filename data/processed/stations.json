@@ -1,0 +1,2744 @@
+[
+  {
+    "station_id": "ST_SIDI_MOUMEN",
+    "nom": "Sidi Moumen",
+    "quartier": "Sidi Moumen",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.515,
+        33.5752
+      ]
+    },
+    "latitude": 33.5752,
+    "longitude": -7.515,
+    "lignes": [
+      "T1"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 4909,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_ENNASSIM",
+    "nom": "Ennassim",
+    "quartier": "Sidi Moumen",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.524091,
+        33.577527
+      ]
+    },
+    "latitude": 33.577527,
+    "longitude": -7.524091,
+    "lignes": [
+      "T1"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 3828,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_MOULAY_RACHID",
+    "nom": "Moulay Rachid",
+    "quartier": "Sidi Moumen",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.533182,
+        33.579855
+      ]
+    },
+    "latitude": 33.579855,
+    "longitude": -7.533182,
+    "lignes": [
+      "T1"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 3651,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_FORCES_AUXILIAIRES",
+    "nom": "Forces Auxiliaires",
+    "quartier": "Sidi Moumen",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.542273,
+        33.582182
+      ]
+    },
+    "latitude": 33.582182,
+    "longitude": -7.542273,
+    "lignes": [
+      "T1"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 5118,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_ATTACHAROUK",
+    "nom": "Attacharouk",
+    "quartier": "Sidi Moumen",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.551364,
+        33.584509
+      ]
+    },
+    "latitude": 33.584509,
+    "longitude": -7.551364,
+    "lignes": [
+      "T1"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 4163,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_OKBA_IBNOU_NAFIAA",
+    "nom": "Okba Ibnou Nafiaa",
+    "quartier": "Sidi Moumen",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.560455,
+        33.586836
+      ]
+    },
+    "latitude": 33.586836,
+    "longitude": -7.560455,
+    "lignes": [
+      "T1"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 4101,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_HAY_RAJA",
+    "nom": "Hay Raja",
+    "quartier": "Hay Mohammadi",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.567318,
+        33.588182
+      ]
+    },
+    "latitude": 33.588182,
+    "longitude": -7.567318,
+    "lignes": [
+      "T1"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 4057,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_HOPITAL_AL_MANSOUR",
+    "nom": "Hôpital Al Mansour",
+    "quartier": "Hay Mohammadi",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.571955,
+        33.588545
+      ]
+    },
+    "latitude": 33.588545,
+    "longitude": -7.571955,
+    "lignes": [
+      "T1"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 3885,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_HAY_MOHAMMADI",
+    "nom": "Hay Mohammadi",
+    "quartier": "Hay Mohammadi",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.576591,
+        33.588909
+      ]
+    },
+    "latitude": 33.588909,
+    "longitude": -7.576591,
+    "lignes": [
+      "T1"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 5108,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_ACHOUHADA",
+    "nom": "Achouhada",
+    "quartier": "Hay Mohammadi",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.581227,
+        33.589273
+      ]
+    },
+    "latitude": 33.589273,
+    "longitude": -7.581227,
+    "lignes": [
+      "T1"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 3809,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_ALI_YAATA",
+    "nom": "Ali Yaata",
+    "quartier": "Roches Noires",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.585864,
+        33.589636
+      ]
+    },
+    "latitude": 33.589636,
+    "longitude": -7.585864,
+    "lignes": [
+      "T1"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 4985,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_GRANDE_CEINTURE",
+    "nom": "Grande Ceinture",
+    "quartier": "Roches Noires",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.5905,
+        33.59
+      ]
+    },
+    "latitude": 33.59,
+    "longitude": -7.5905,
+    "lignes": [
+      "T1"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 5116,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_BAHMAD",
+    "nom": "Bahmad",
+    "quartier": "Roches Noires",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.595645,
+        33.590509
+      ]
+    },
+    "latitude": 33.590509,
+    "longitude": -7.595645,
+    "lignes": [
+      "T1"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 4716,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_GARE_CASA_VOYAGEURS",
+    "nom": "Gare Casa Voyageurs",
+    "quartier": "Belvédère",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.600791,
+        33.591018
+      ]
+    },
+    "latitude": 33.591018,
+    "longitude": -7.600791,
+    "lignes": [
+      "T1",
+      "T4"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": true,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 12078,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_PLACE_AL_YASSIR",
+    "nom": "Place Al Yassir",
+    "quartier": "Belvédère",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.605936,
+        33.591527
+      ]
+    },
+    "latitude": 33.591527,
+    "longitude": -7.605936,
+    "lignes": [
+      "T1"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 7609,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_LA_RESISTANCE",
+    "nom": "La Résistance",
+    "quartier": "Centre-Ville",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.611082,
+        33.592036
+      ]
+    },
+    "latitude": 33.592036,
+    "longitude": -7.611082,
+    "lignes": [
+      "T1"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 7264,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_MOHAMMED_DIOURI",
+    "nom": "Mohammed Diouri",
+    "quartier": "Centre-Ville",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.616227,
+        33.592545
+      ]
+    },
+    "latitude": 33.592545,
+    "longitude": -7.616227,
+    "lignes": [
+      "T1"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 6465,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_MARCHE_CENTRAL",
+    "nom": "Marché Central",
+    "quartier": "Centre-Ville",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.619291,
+        33.591136
+      ]
+    },
+    "latitude": 33.591136,
+    "longitude": -7.619291,
+    "lignes": [
+      "T1"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 6461,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_PLACE_NATIONS_UNIES",
+    "nom": "Place Nations Unies",
+    "quartier": "Centre-Ville",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.620273,
+        33.587809
+      ]
+    },
+    "latitude": 33.587809,
+    "longitude": -7.620273,
+    "lignes": [
+      "T1",
+      "T3"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": true,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 12091,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_PLACE_MOHAMMED_V",
+    "nom": "Place Mohammed V",
+    "quartier": "Centre-Ville",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.621255,
+        33.584482
+      ]
+    },
+    "latitude": 33.584482,
+    "longitude": -7.621255,
+    "lignes": [
+      "T1"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 6847,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_HASSAN_II",
+    "nom": "Hassan II",
+    "quartier": "Gauthier",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.622236,
+        33.581155
+      ]
+    },
+    "latitude": 33.581155,
+    "longitude": -7.622236,
+    "lignes": [
+      "T1"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 4076,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_LES_HOPITAUX",
+    "nom": "Les Hôpitaux",
+    "quartier": "Quartier des Hôpitaux",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.623218,
+        33.577827
+      ]
+    },
+    "latitude": 33.577827,
+    "longitude": -7.623218,
+    "lignes": [
+      "T1"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 4634,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_FACULTE_DE_MEDECINE",
+    "nom": "Faculté de Médecine",
+    "quartier": "Quartier des Hôpitaux",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.6242,
+        33.5745
+      ]
+    },
+    "latitude": 33.5745,
+    "longitude": -7.6242,
+    "lignes": [
+      "T1"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 4832,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_ABDELMOUMEN",
+    "nom": "Abdelmoumen",
+    "quartier": "Maârif",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.627255,
+        33.570682
+      ]
+    },
+    "latitude": 33.570682,
+    "longitude": -7.627255,
+    "lignes": [
+      "T1",
+      "T2"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": true,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 11954,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_BACHKOU",
+    "nom": "Bachkou",
+    "quartier": "Oasis",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.630309,
+        33.566864
+      ]
+    },
+    "latitude": 33.566864,
+    "longitude": -7.630309,
+    "lignes": [
+      "T1"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 4749,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_MEKKA",
+    "nom": "Mekka",
+    "quartier": "Oasis",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.633364,
+        33.563045
+      ]
+    },
+    "latitude": 33.563045,
+    "longitude": -7.633364,
+    "lignes": [
+      "T1"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 4007,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_GARE_DE_L_OASIS",
+    "nom": "Gare de l'Oasis",
+    "quartier": "Oasis",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.636418,
+        33.559227
+      ]
+    },
+    "latitude": 33.559227,
+    "longitude": -7.636418,
+    "lignes": [
+      "T1"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 5066,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_PANORAMIQUE",
+    "nom": "Panoramique",
+    "quartier": "Californie",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.639473,
+        33.555409
+      ]
+    },
+    "latitude": 33.555409,
+    "longitude": -7.639473,
+    "lignes": [
+      "T1"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 4930,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_TECHNOPARK",
+    "nom": "Technopark",
+    "quartier": "Sidi Maârouf",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.642364,
+        33.550864
+      ]
+    },
+    "latitude": 33.550864,
+    "longitude": -7.642364,
+    "lignes": [
+      "T1"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 5036,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_ZENITH",
+    "nom": "Zénith",
+    "quartier": "Sidi Maârouf",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.645091,
+        33.545591
+      ]
+    },
+    "latitude": 33.545591,
+    "longitude": -7.645091,
+    "lignes": [
+      "T1"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 4716,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_CITE_DE_L_AIR",
+    "nom": "Cité de l'Air",
+    "quartier": "Sidi Maârouf",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.647818,
+        33.540318
+      ]
+    },
+    "latitude": 33.540318,
+    "longitude": -7.647818,
+    "lignes": [
+      "T1",
+      "BW1"
+    ],
+    "modes": [
+      "Tramway",
+      "Busway"
+    ],
+    "correspondance": true,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 9959,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_FACULTES",
+    "nom": "Facultés",
+    "quartier": "Sidi Maârouf",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.650545,
+        33.535045
+      ]
+    },
+    "latitude": 33.535045,
+    "longitude": -7.650545,
+    "lignes": [
+      "T1"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 4051,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_UNIVERSITE_HASSAN_II",
+    "nom": "Université Hassan II",
+    "quartier": "Lissasfa",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.653273,
+        33.529773
+      ]
+    },
+    "latitude": 33.529773,
+    "longitude": -7.653273,
+    "lignes": [
+      "T1"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 4519,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_LISSASFA",
+    "nom": "Lissasfa",
+    "quartier": "Lissasfa",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.656,
+        33.5245
+      ]
+    },
+    "latitude": 33.5245,
+    "longitude": -7.656,
+    "lignes": [
+      "T1",
+      "BW2"
+    ],
+    "modes": [
+      "Tramway",
+      "Busway"
+    ],
+    "correspondance": true,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 10306,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_AIN_DIAB_PLAGE",
+    "nom": "Ain Diab Plage",
+    "quartier": "Ain Diab",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.6745,
+        33.5975
+      ]
+    },
+    "latitude": 33.5975,
+    "longitude": -7.6745,
+    "lignes": [
+      "T2"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 4169,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_SYNDICAT",
+    "nom": "Syndicat",
+    "quartier": "Ain Diab",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.67075,
+        33.594318
+      ]
+    },
+    "latitude": 33.594318,
+    "longitude": -7.67075,
+    "lignes": [
+      "T2"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 5257,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_LIDO",
+    "nom": "Lido",
+    "quartier": "Ain Diab",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.667,
+        33.591136
+      ]
+    },
+    "latitude": 33.591136,
+    "longitude": -7.667,
+    "lignes": [
+      "T2"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 5380,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_LITTORAL",
+    "nom": "Littoral",
+    "quartier": "Ain Diab",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.66325,
+        33.587955
+      ]
+    },
+    "latitude": 33.587955,
+    "longitude": -7.66325,
+    "lignes": [
+      "T2"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 3613,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_HAY_HASSANI",
+    "nom": "Hay Hassani",
+    "quartier": "Hay Hassani",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.6595,
+        33.584773
+      ]
+    },
+    "latitude": 33.584773,
+    "longitude": -7.6595,
+    "lignes": [
+      "T2",
+      "BW2"
+    ],
+    "modes": [
+      "Tramway",
+      "Busway"
+    ],
+    "correspondance": true,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 10654,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_SIDI_ABDERRAHMANE",
+    "nom": "Sidi Abderrahmane",
+    "quartier": "Hay Hassani",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.653391,
+        33.582273
+      ]
+    },
+    "latitude": 33.582273,
+    "longitude": -7.653391,
+    "lignes": [
+      "T2"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 5250,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_PLACE_FINANCIERE",
+    "nom": "Place Financière",
+    "quartier": "Anfa",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.645709,
+        33.580227
+      ]
+    },
+    "latitude": 33.580227,
+    "longitude": -7.645709,
+    "lignes": [
+      "T2"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 3926,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_ANFA_PARK",
+    "nom": "Anfa Park",
+    "quartier": "Anfa",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.638027,
+        33.578182
+      ]
+    },
+    "latitude": 33.578182,
+    "longitude": -7.638027,
+    "lignes": [
+      "T2"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 5029,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_CITE_DE_LA_CULTURE",
+    "nom": "Cité de la Culture",
+    "quartier": "Anfa",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.630345,
+        33.576136
+      ]
+    },
+    "latitude": 33.576136,
+    "longitude": -7.630345,
+    "lignes": [
+      "T2"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 4465,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_BD_GHANDI",
+    "nom": "Bd Ghandi",
+    "quartier": "Maârif",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.622918,
+        33.574364
+      ]
+    },
+    "latitude": 33.574364,
+    "longitude": -7.622918,
+    "lignes": [
+      "T2"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 7096,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_RIVIERA",
+    "nom": "Riviera",
+    "quartier": "Maârif",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.616509,
+        33.573682
+      ]
+    },
+    "latitude": 33.573682,
+    "longitude": -7.616509,
+    "lignes": [
+      "T2"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 6969,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_BEAUSEJOUR",
+    "nom": "Beauséjour",
+    "quartier": "Maârif",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.6101,
+        33.573
+      ]
+    },
+    "latitude": 33.573,
+    "longitude": -7.6101,
+    "lignes": [
+      "T2"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 6718,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_ANOUAL",
+    "nom": "Anoual",
+    "quartier": "Maârif",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.603691,
+        33.572318
+      ]
+    },
+    "latitude": 33.572318,
+    "longitude": -7.603691,
+    "lignes": [
+      "T2"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 6840,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_EL_FIDA",
+    "nom": "El Fida",
+    "quartier": "Mers Sultan",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.590909,
+        33.573773
+      ]
+    },
+    "latitude": 33.573773,
+    "longitude": -7.590909,
+    "lignes": [
+      "T2"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 5163,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_DERB_SULTAN",
+    "nom": "Derb Sultan",
+    "quartier": "Derb Sultan",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.584545,
+        33.576614
+      ]
+    },
+    "latitude": 33.576614,
+    "longitude": -7.584545,
+    "lignes": [
+      "T2",
+      "T3"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": true,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 12589,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_PLACE_SRAGHNA",
+    "nom": "Place Sraghna",
+    "quartier": "Derb Sultan",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.578182,
+        33.579455
+      ]
+    },
+    "latitude": 33.579455,
+    "longitude": -7.578182,
+    "lignes": [
+      "T2"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 6609,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_HOPITAL_MOHAMMED_V",
+    "nom": "Hôpital Mohammed V",
+    "quartier": "Hay Mohammadi",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.571818,
+        33.582295
+      ]
+    },
+    "latitude": 33.582295,
+    "longitude": -7.571818,
+    "lignes": [
+      "T2"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 3789,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_CARRIERES_CENTRALES",
+    "nom": "Carrières Centrales",
+    "quartier": "Hay Mohammadi",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.562091,
+        33.586636
+      ]
+    },
+    "latitude": 33.586636,
+    "longitude": -7.562091,
+    "lignes": [
+      "T2"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 4378,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_PREFECTURE_AIN_SEBAA",
+    "nom": "Préfecture Ain Sebaa",
+    "quartier": "Ain Sebaa",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.547318,
+        33.593227
+      ]
+    },
+    "latitude": 33.593227,
+    "longitude": -7.547318,
+    "lignes": [
+      "T2"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 3798,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_AIN_SEBAA",
+    "nom": "Ain Sebaa",
+    "quartier": "Ain Sebaa",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.532545,
+        33.599818
+      ]
+    },
+    "latitude": 33.599818,
+    "longitude": -7.532545,
+    "lignes": [
+      "T2"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 4335,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_AEROPOLE",
+    "nom": "Aéropole",
+    "quartier": "Sidi Bernoussi",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.517773,
+        33.606409
+      ]
+    },
+    "latitude": 33.606409,
+    "longitude": -7.517773,
+    "lignes": [
+      "T2"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 5335,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_SIDI_BERNOUSSI",
+    "nom": "Sidi Bernoussi",
+    "quartier": "Sidi Bernoussi",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.503,
+        33.613
+      ]
+    },
+    "latitude": 33.613,
+    "longitude": -7.503,
+    "lignes": [
+      "T2"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 4304,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_GARE_CASA_PORT",
+    "nom": "Gare Casa Port",
+    "quartier": "Centre-Ville",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.6128,
+        33.5998
+      ]
+    },
+    "latitude": 33.5998,
+    "longitude": -7.6128,
+    "lignes": [
+      "T3"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 7636,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_PLACE_DE_LA_VICTOIRE",
+    "nom": "Place de la Victoire",
+    "quartier": "Mers Sultan",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.6168,
+        33.595133
+      ]
+    },
+    "latitude": 33.595133,
+    "longitude": -7.6168,
+    "lignes": [
+      "T3",
+      "T4"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": true,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 9641,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_BD_MOHAMMED_VI",
+    "nom": "Bd Mohammed VI",
+    "quartier": "Mers Sultan",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.6188,
+        33.5928
+      ]
+    },
+    "latitude": 33.5928,
+    "longitude": -7.6188,
+    "lignes": [
+      "T3"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 5252,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_OULAD_ZIANE",
+    "nom": "Oulad Ziane",
+    "quartier": "Derb Sultan",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.6036,
+        33.5786
+      ]
+    },
+    "latitude": 33.5786,
+    "longitude": -7.6036,
+    "lignes": [
+      "T3"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 6488,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_GARAGE_ALLAL",
+    "nom": "Garage Allal",
+    "quartier": "Ben M'Sick",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.596,
+        33.5715
+      ]
+    },
+    "latitude": 33.5715,
+    "longitude": -7.596,
+    "lignes": [
+      "T3"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 5094,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_IDRISSIA",
+    "nom": "Idrissia",
+    "quartier": "Ben M'Sick",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.587667,
+        33.567167
+      ]
+    },
+    "latitude": 33.567167,
+    "longitude": -7.587667,
+    "lignes": [
+      "T3"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 4540,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_BEN_M_SICK",
+    "nom": "Ben M'Sick",
+    "quartier": "Ben M'Sick",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.579333,
+        33.562833
+      ]
+    },
+    "latitude": 33.562833,
+    "longitude": -7.579333,
+    "lignes": [
+      "T3"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 4698,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_SBATA",
+    "nom": "Sbata",
+    "quartier": "Sbata",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.571,
+        33.5585
+      ]
+    },
+    "latitude": 33.5585,
+    "longitude": -7.571,
+    "lignes": [
+      "T3"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 3855,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_BOULEVARD_AL_QODS",
+    "nom": "Boulevard Al Qods",
+    "quartier": "Sbata",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.561333,
+        33.553333
+      ]
+    },
+    "latitude": 33.553333,
+    "longitude": -7.561333,
+    "lignes": [
+      "T3"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 4375,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_HAY_SALAMA",
+    "nom": "Hay Salama",
+    "quartier": "Moulay Rachid",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.551667,
+        33.548167
+      ]
+    },
+    "latitude": 33.548167,
+    "longitude": -7.551667,
+    "lignes": [
+      "T3"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 3761,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_HAY_EL_WAHDA",
+    "nom": "Hay El Wahda",
+    "quartier": "Moulay Rachid",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.542,
+        33.543
+      ]
+    },
+    "latitude": 33.543,
+    "longitude": -7.542,
+    "lignes": [
+      "T3"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 4730,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_PARC_DE_LA_LIGUE_ARABE",
+    "nom": "Parc de la Ligue Arabe",
+    "quartier": "Centre-Ville",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.6255,
+        33.5865
+      ]
+    },
+    "latitude": 33.5865,
+    "longitude": -7.6255,
+    "lignes": [
+      "T4"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 7000,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_MERS_SULTAN",
+    "nom": "Mers Sultan",
+    "quartier": "Mers Sultan",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.609944,
+        33.588056
+      ]
+    },
+    "latitude": 33.588056,
+    "longitude": -7.609944,
+    "lignes": [
+      "T4"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 5298,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_IBN_TACHFINE",
+    "nom": "Ibn Tachfine",
+    "quartier": "Roches Noires",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.570667,
+        33.579111
+      ]
+    },
+    "latitude": 33.579111,
+    "longitude": -7.570667,
+    "lignes": [
+      "T4"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 4887,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_OULED_ZIANE_EST",
+    "nom": "Ouled Ziane Est",
+    "quartier": "Ben M'Sick",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.560556,
+        33.572889
+      ]
+    },
+    "latitude": 33.572889,
+    "longitude": -7.560556,
+    "lignes": [
+      "T4"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 4866,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_AL_FALAH",
+    "nom": "Al Falah",
+    "quartier": "Moulay Rachid",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.551667,
+        33.566667
+      ]
+    },
+    "latitude": 33.566667,
+    "longitude": -7.551667,
+    "lignes": [
+      "T4"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 5364,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_HAY_MOULAY_RACHID",
+    "nom": "Hay Moulay Rachid",
+    "quartier": "Moulay Rachid",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.543111,
+        33.560778
+      ]
+    },
+    "latitude": 33.560778,
+    "longitude": -7.543111,
+    "lignes": [
+      "T4"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 4340,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_CAMPUS_MOULAY_RACHID",
+    "nom": "Campus Moulay Rachid",
+    "quartier": "Moulay Rachid",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.535556,
+        33.555889
+      ]
+    },
+    "latitude": 33.555889,
+    "longitude": -7.535556,
+    "lignes": [
+      "T4"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 4782,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_MOHAMMED_ERRADI",
+    "nom": "Mohammed Erradi",
+    "quartier": "Moulay Rachid",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.528,
+        33.551
+      ]
+    },
+    "latitude": 33.551,
+    "longitude": -7.528,
+    "lignes": [
+      "T4"
+    ],
+    "modes": [
+      "Tramway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 3993,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_OMAR_AL_KHIAM",
+    "nom": "Omar Al Khiam",
+    "quartier": "Beauséjour",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.638,
+        33.561
+      ]
+    },
+    "latitude": 33.561,
+    "longitude": -7.638,
+    "lignes": [
+      "BW1",
+      "BW2"
+    ],
+    "modes": [
+      "Busway"
+    ],
+    "correspondance": true,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 8942,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_LAYMOUNE",
+    "nom": "Laymoune",
+    "quartier": "Hay Hassani",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.6266,
+        33.5538
+      ]
+    },
+    "latitude": 33.5538,
+    "longitude": -7.6266,
+    "lignes": [
+      "BW1"
+    ],
+    "modes": [
+      "Busway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 2142,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_AL_QODS",
+    "nom": "Al Qods",
+    "quartier": "Ain Chock",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.6209,
+        33.5502
+      ]
+    },
+    "latitude": 33.5502,
+    "longitude": -7.6209,
+    "lignes": [
+      "BW1"
+    ],
+    "modes": [
+      "Busway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 2093,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_CALIFORNIE",
+    "nom": "Californie",
+    "quartier": "Californie",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.6142,
+        33.547
+      ]
+    },
+    "latitude": 33.547,
+    "longitude": -7.6142,
+    "lignes": [
+      "BW1"
+    ],
+    "modes": [
+      "Busway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 3354,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_TADDART",
+    "nom": "Taddart",
+    "quartier": "Ain Chock",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.607,
+        33.544
+      ]
+    },
+    "latitude": 33.544,
+    "longitude": -7.607,
+    "lignes": [
+      "BW1"
+    ],
+    "modes": [
+      "Busway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 2466,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_AIN_CHOCK",
+    "nom": "Ain Chock",
+    "quartier": "Ain Chock",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.5998,
+        33.541
+      ]
+    },
+    "latitude": 33.541,
+    "longitude": -7.5998,
+    "lignes": [
+      "BW1"
+    ],
+    "modes": [
+      "Busway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 3583,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_SIDI_OTHMANE",
+    "nom": "Sidi Othmane",
+    "quartier": "Sidi Othmane",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.5923,
+        33.5379
+      ]
+    },
+    "latitude": 33.5379,
+    "longitude": -7.5923,
+    "lignes": [
+      "BW1"
+    ],
+    "modes": [
+      "Busway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 2592,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_AL_AZHAR",
+    "nom": "Al Azhar",
+    "quartier": "Sidi Othmane",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.5842,
+        33.5346
+      ]
+    },
+    "latitude": 33.5346,
+    "longitude": -7.5842,
+    "lignes": [
+      "BW1"
+    ],
+    "modes": [
+      "Busway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 2163,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_SALMIA_1",
+    "nom": "Salmia 1",
+    "quartier": "Salmia",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.5761,
+        33.5313
+      ]
+    },
+    "latitude": 33.5313,
+    "longitude": -7.5761,
+    "lignes": [
+      "BW1"
+    ],
+    "modes": [
+      "Busway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 3751,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_SALMIA_2",
+    "nom": "Salmia 2",
+    "quartier": "Salmia",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.568,
+        33.528
+      ]
+    },
+    "latitude": 33.528,
+    "longitude": -7.568,
+    "lignes": [
+      "BW1"
+    ],
+    "modes": [
+      "Busway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 2476,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_ERRAHMA_CENTRE",
+    "nom": "Errahma Centre",
+    "quartier": "Errahma",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.698,
+        33.541
+      ]
+    },
+    "latitude": 33.541,
+    "longitude": -7.698,
+    "lignes": [
+      "BW2"
+    ],
+    "modes": [
+      "Busway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 3774,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_ERRAHMA_SUD",
+    "nom": "Errahma Sud",
+    "quartier": "Errahma",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.687125,
+        33.545875
+      ]
+    },
+    "latitude": 33.545875,
+    "longitude": -7.687125,
+    "lignes": [
+      "BW2"
+    ],
+    "modes": [
+      "Busway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 2206,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_DAR_BOUAZZA_CARREFOUR",
+    "nom": "Dar Bouazza Carrefour",
+    "quartier": "Errahma",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.67625,
+        33.55075
+      ]
+    },
+    "latitude": 33.55075,
+    "longitude": -7.67625,
+    "lignes": [
+      "BW2"
+    ],
+    "modes": [
+      "Busway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 2778,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_OULFA",
+    "nom": "Oulfa",
+    "quartier": "Hay Hassani",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.665125,
+        33.554875
+      ]
+    },
+    "latitude": 33.554875,
+    "longitude": -7.665125,
+    "lignes": [
+      "BW2"
+    ],
+    "modes": [
+      "Busway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 2569,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_EL_HAJEB",
+    "nom": "El Hajeb",
+    "quartier": "Hay Hassani",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.641875,
+        33.560125
+      ]
+    },
+    "latitude": 33.560125,
+    "longitude": -7.641875,
+    "lignes": [
+      "BW2"
+    ],
+    "modes": [
+      "Busway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 2928,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  },
+  {
+    "station_id": "ST_SIDI_MAAROUF",
+    "nom": "Sidi Maârouf",
+    "quartier": "Sidi Maârouf",
+    "ville": "Casablanca",
+    "localisation": {
+      "type": "Point",
+      "coordinates": [
+        -7.64425,
+        33.541
+      ]
+    },
+    "latitude": 33.541,
+    "longitude": -7.64425,
+    "lignes": [
+      "BW2"
+    ],
+    "modes": [
+      "Busway"
+    ],
+    "correspondance": false,
+    "accessibilite_pmr": true,
+    "equipements": [
+      "abribus",
+      "distributeur_billets",
+      "affichage_temps_reel"
+    ],
+    "frequentation_estimee_jour": 3301,
+    "source_donnee": "reelle_casatramway_casabusway_coords_approx"
+  }
+]

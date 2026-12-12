@@ -1,0 +1,681 @@
+"""Application web de recherche d'itinéraires à Casablanca — MongoDB + Neo4j + Python."""
+
+from __future__ import annotations
+
+import sys
+from pathlib import Path
+
+ROOT_DIR = Path(__file__).resolve().parent.parent
+if str(ROOT_DIR) not in sys.path:
+    sys.path.insert(0, str(ROOT_DIR))
+
+import pandas as pd
+import plotly.express as px
+import plotly.graph_objects as go
+import streamlit as st
+
+from src.cypher_queries import run_all_cypher_queries
+from src.graph_analysis import (
+    analyze_connectivity_and_resilience,
+    compute_centrality_metrics,
+    load_station_graph_from_neo4j,
+)
+from src.mongo_connection import get_collection_counts, get_mongo_client
+from src.mongo_queries import run_all_mongo_queries
+from src.neo4j_connection import get_graph_counts
+from src.performance import run_performance_report
+from src.perturbations_service import add_perturbation
+from src.route_planner import find_routes
+
+st.set_page_config(
+    page_title="Mobilité Casablanca — Recherche d'itinéraires",
+    page_icon="🚊",
+    layout="wide",
+    initial_sidebar_state="expanded",
+)
+
+# Style CSS inspiré de l'identité visuelle Casa Tramway / Casa Busway
+st.markdown(
+    """
+    <style>
+    .hero-box {
+        background: linear-gradient(135deg, #0F172A 0%, #1E293B 60%, #E30613 140%);
+        color: #FFFFFF;
+        padding: 1.5rem 1.8rem;
+        border-radius: 14px;
+        margin-bottom: 1.2rem;
+    }
+    .hero-title {
+        font-size: 2rem;
+        font-weight: 800;
+        margin: 0 0 0.35rem 0;
+    }
+    .hero-sub {
+        font-size: 1rem;
+        color: #E2E8F0;
+        margin: 0;
+    }
+    .line-badge {
+        display: inline-block;
+        padding: 0.2rem 0.65rem;
+        border-radius: 999px;
+        color: #FFFFFF;
+        font-weight: 700;
+        font-size: 0.85rem;
+        margin-right: 0.35rem;
+    }
+    .step-card {
+        border-left: 5px solid #0085C7;
+        background-color: #F8FAFC;
+        padding: 0.85rem 1rem;
+        border-radius: 0 10px 10px 0;
+        margin-bottom: 0.7rem;
+        color: #0F172A;
+    }
+    </style>
+    """,
+    unsafe_allow_html=True,
+)
+
+
+@st.cache_data(ttl=120)
+def load_base_data() -> dict:
+    """Charge les collections MongoDB et les compteurs Neo4j."""
+    client = get_mongo_client()
+    try:
+        db = client["mobilite_casablanca"]
+        stations = list(db.stations.find({}, {"_id": 0}).sort("nom", 1))
+        lignes = list(db.lignes.find({}, {"_id": 0}).sort("ligne_id", 1))
+        trajets = list(db.trajets.find({}, {"_id": 0}))
+        perturbations = list(db.perturbations.find({}, {"_id": 0}))
+    finally:
+        client.close()
+
+    return {
+        "stations": stations,
+        "lignes": lignes,
+        "trajets": trajets,
+        "perturbations": perturbations,
+        "mongo_counts": get_collection_counts(),
+        "neo4j_counts": get_graph_counts(),
+    }
+
+
+@st.cache_resource
+def load_graph():
+    """Charge le graphe des stations extrait de Neo4j pour les analyses de résilience."""
+    return load_station_graph_from_neo4j()
+
+
+@st.cache_data(ttl=120)
+def get_cached_mongo_queries() -> dict:
+    """Met en cache les résultats des analyses d'exploitation."""
+    return run_all_mongo_queries()
+
+
+@st.cache_data(ttl=120)
+def get_cached_cypher_queries() -> dict:
+    """Met en cache les résultats des analyses de topologie."""
+    return run_all_cypher_queries()
+
+
+@st.cache_data(ttl=120)
+def get_cached_centrality() -> list[dict]:
+    """Met en cache le calcul des pôles stratégiques."""
+    return compute_centrality_metrics(load_graph())
+
+
+@st.cache_data(ttl=120)
+def get_cached_routes(dep_id: str, arr_id: str) -> dict:
+    """Met en cache les itinéraires calculés pour une réponse instantanée."""
+    return find_routes(dep_id, arr_id)
+
+
+def render_route_map(route: dict) -> go.Figure:
+    """Construit une carte interactive Plotly du trajet recommandé."""
+    fig = go.Figure()
+
+    for seg in route["segments"]:
+        seg_stations = [
+            st_obj
+            for st_obj in route["stations"]
+            if st_obj["nom"] in seg["stations"]
+        ]
+        # Conserver l'ordre exact le long du segment
+        st_by_name = {s["nom"]: s for s in route["stations"]}
+        ordered_seg = [st_by_name[name] for name in seg["stations"] if name in st_by_name]
+        if not ordered_seg:
+            ordered_seg = seg_stations
+
+        fig.add_trace(
+            go.Scattermap(
+                lat=[s["latitude"] for s in ordered_seg],
+                lon=[s["longitude"] for s in ordered_seg],
+                mode="lines+markers",
+                line={"width": 5, "color": seg["couleur"]},
+                marker={"size": 10, "color": seg["couleur"]},
+                text=[f"{s['nom']} ({seg['ligne_id']})" for s in ordered_seg],
+                hoverinfo="text",
+                name=f"{seg['ligne_id']} ({seg['depart']} → {seg['arrivee']})",
+            )
+        )
+
+    # Marqueurs Départ et Arrivée
+    dep, arr = route["depart"], route["arrivee"]
+    fig.add_trace(
+        go.Scattermap(
+            lat=[dep["latitude"], arr["latitude"]],
+            lon=[dep["longitude"], arr["longitude"]],
+            mode="markers+text",
+            marker={"size": 16, "color": ["#16A34A", "#DC2626"]},
+            text=[f"Départ : {dep['nom']}", f"Arrivée : {arr['nom']}"],
+            textposition="top center",
+            name="Départ / Arrivée",
+        )
+    )
+
+    center_lat = sum(s["latitude"] for s in route["stations"]) / len(route["stations"])
+    center_lon = sum(s["longitude"] for s in route["stations"]) / len(route["stations"])
+    fig.update_layout(
+        map={"style": "open-street-map", "center": {"lat": center_lat, "lon": center_lon}, "zoom": 11.7},
+        margin={"l": 0, "r": 0, "t": 10, "b": 0},
+        height=460,
+        legend={"orientation": "h", "yanchor": "bottom", "y": 0.01, "x": 0.01},
+    )
+    return fig
+
+
+def render_route_details(route: dict, title_prefix: str = "Itinéraire recommandé") -> None:
+    """Affiche le détail complet d'un itinéraire."""
+    st.subheader(f"{title_prefix} : {route['depart']['nom']} → {route['arrivee']['nom']}")
+
+    badges_html = " ".join(
+        f"<span class='line-badge' style='background:{next((s['couleur'] for s in route['segments'] if s['ligne_id']==lid), '#334155')}'>{lid}</span>"
+        for lid in route["lignes_utilisees"]
+    )
+    st.markdown(f"**Lignes à utiliser :** {badges_html}", unsafe_allow_html=True)
+
+    k1, k2, k3, k4 = st.columns(4)
+    k1.metric("Distance estimée", f"{route['distance_totale_km']} km")
+    k2.metric(
+        "Durée estimée",
+        f"{route['duree_estimee_min']} min" if route["duree_estimee_min"] is not None else "Non calculable",
+    )
+    k3.metric("Changements", route["nombre_changements"])
+    k4.metric("Arrêts", route["nombre_arrets"])
+
+    if route["perturbations_actives"]:
+        for p in route["perturbations_actives"]:
+            st.warning(
+                f"⚠️ **Perturbation active** sur {', '.join(p['lignes_affectees'])} : "
+                f"{p['titre']} (gravité : {p['gravite']}, impact capacité : {p['impact_capacite_pct']} %)"
+            )
+
+    col_steps, col_map = st.columns([1.05, 1.25])
+    with col_steps:
+        st.markdown("#### Feuille de route")
+        for seg in route["segments"]:
+            temps_txt = f"~{seg['temps_min']} min" if seg["temps_min"] is not None else "durée non disponible"
+            if seg["type"] == "transit":
+                st.markdown(
+                    f"""
+                    <div class="step-card" style="border-left-color:{seg['couleur']};">
+                        <span class="line-badge" style="background:{seg['couleur']};">{seg['ligne_id']}</span>
+                        <strong>{seg['mode']}</strong> — {seg['depart']} → {seg['arrivee']}<br/>
+                        <small>{seg['arrets']} arrêt(s) • {seg['distance_km']} km • {temps_txt}</small>
+                    </div>
+                    """,
+                    unsafe_allow_html=True,
+                )
+            else:
+                st.markdown(
+                    f"""
+                    <div class="step-card" style="border-left-color:#64748B;">
+                        <span class="line-badge" style="background:#64748B;">Marche</span>
+                        <strong>Correspondance piétonne</strong> — {seg['depart']} → {seg['arrivee']}<br/>
+                        <small>{seg['distance_km']} km • {temps_txt}</small>
+                    </div>
+                    """,
+                    unsafe_allow_html=True,
+                )
+
+        if route["correspondances"]:
+            st.markdown("**Correspondances nécessaires :**")
+            for corr in route["correspondances"]:
+                st.markdown(
+                    f"- **{corr['station']}** : `{corr['de_ligne']}` → `{corr['vers_ligne']}` ({corr['type']})"
+                )
+
+        if route["stations_intermediaires"]:
+            with st.expander(f"Voir les {len(route['stations_intermediaires'])} stations intermédiaires"):
+                st.write(" → ".join(route["stations_intermediaires"]))
+
+    with col_map:
+        st.plotly_chart(render_route_map(route), use_container_width=True)
+
+
+data = load_base_data()
+df_stations = pd.DataFrame(data["stations"])
+df_lignes = pd.DataFrame(data["lignes"])
+df_trajets = pd.DataFrame(data["trajets"])
+df_perturbations = pd.DataFrame(data["perturbations"])
+
+# Barre latérale façon menu de site web moderne (sans boutons radio)
+MENU_ITEMS = [
+    ("🏠 Accueil & Itinéraires", "🔍 Accueil et recherche d'itinéraire"),
+    ("🗺️ Carte du réseau", "🗺️ Carte du réseau"),
+    ("🚉 Stations et lignes", "🚉 Informations stations et lignes"),
+    ("⚠️ Perturbations & Résilience", "⚠️ Perturbations et résilience"),
+    ("📊 Statistiques & Analyses", "📊 Statistiques et analyses du réseau"),
+    ("ℹ️ À propos du service", "📘 À propos du service"),
+]
+
+if "active_page" not in st.session_state:
+    st.session_state["active_page"] = MENU_ITEMS[0][1]
+
+st.sidebar.title("🚊 Mobilité Casablanca")
+st.sidebar.caption("Réseau Casa Tramway & Casa Busway")
+st.sidebar.markdown("---")
+
+for label, page_key in MENU_ITEMS:
+    is_active = st.session_state["active_page"] == page_key
+    if st.sidebar.button(
+        label,
+        key=f"nav_{page_key}",
+        use_container_width=True,
+        type="primary" if is_active else "secondary",
+    ):
+        st.session_state["active_page"] = page_key
+        st.rerun()
+
+page = st.session_state["active_page"]
+st.sidebar.markdown("---")
+st.sidebar.caption(
+    f"Réseau actif : {data['mongo_counts']['stations']} stations • "
+    f"{data['mongo_counts']['lignes']} lignes • "
+    f"{len(df_perturbations[df_perturbations['statut'] == 'active'])} alerte(s) en cours"
+)
+
+
+# ============================================================================
+# 1. ACCUEIL ET RECHERCHE D'ITINÉRAIRE (PAGE PRINCIPALE)
+# ============================================================================
+if page == "🔍 Accueil et recherche d'itinéraire":
+    st.markdown(
+        """
+        <div class="hero-box">
+            <div class="hero-title">🚊 Mobilité Casablanca</div>
+            <p class="hero-sub">
+                Trouvez votre itinéraire optimal sur le réseau Casa Tramway (T1, T2, T3, T4)
+                et Casa Busway (BW1, BW2).
+            </p>
+        </div>
+        """,
+        unsafe_allow_html=True,
+    )
+
+    station_labels = {
+        f"{s['nom']} — {s['quartier']} ({', '.join(s['lignes'])})": s["station_id"]
+        for s in data["stations"]
+    }
+    labels_list = list(station_labels.keys())
+
+    default_dep_idx = next(
+        (i for i, lbl in enumerate(labels_list) if "Sidi Maârouf" in lbl), 0
+    )
+    default_arr_idx = next(
+        (i for i, lbl in enumerate(labels_list) if "Gare Casa Voyageurs" in lbl), 1
+    )
+
+    with st.form("route_search_form"):
+        c_dep, c_arr, c_btn = st.columns([1.4, 1.4, 0.9])
+        with c_dep:
+            dep_label = st.selectbox(
+                "Station de départ",
+                options=labels_list,
+                index=default_dep_idx,
+            )
+        with c_arr:
+            arr_label = st.selectbox(
+                "Station de destination",
+                options=labels_list,
+                index=default_arr_idx,
+            )
+        with c_btn:
+            st.markdown("<br/>", unsafe_allow_html=True)
+            submitted = st.form_submit_button(
+                "Rechercher mon itinéraire",
+                type="primary",
+                use_container_width=True,
+            )
+
+    if submitted or "last_search" not in st.session_state:
+        st.session_state["last_search"] = (
+            station_labels[dep_label],
+            station_labels[arr_label],
+        )
+
+    dep_id, arr_id = st.session_state["last_search"]
+    search_result = get_cached_routes(dep_id, arr_id)
+
+    if not search_result["found"]:
+        st.error(search_result["message"])
+    else:
+        routes = search_result["routes"]
+        render_route_details(routes[0], title_prefix="Meilleur itinéraire")
+
+        if len(routes) > 1:
+            st.markdown("---")
+            st.subheader("Autres itinéraires possibles")
+            for idx, alt in enumerate(routes[1:], start=2):
+                dur = f"{alt['duree_estimee_min']} min" if alt["duree_estimee_min"] is not None else "N/A"
+                with st.expander(
+                    f"Option {idx} : {' → '.join(alt['lignes_utilisees'])} "
+                    f"({alt['nombre_changements']} changement(s), {alt['distance_totale_km']} km, ~{dur})"
+                ):
+                    render_route_details(alt, title_prefix=f"Option {idx}")
+
+    st.caption(
+        "ℹ️ Les durées sont estimées à partir des vitesses commerciales moyennes du réseau "
+        "et des correspondances piétonnes. Les coordonnées GPS des stations sont approximatives le long des corridors officiels."
+    )
+
+
+# ============================================================================
+# 2. CARTE DU RÉSEAU
+# ============================================================================
+elif page == "🗺️ Carte du réseau":
+    st.title("🗺️ Carte du réseau Casa Tramway & Casa Busway")
+
+    mode_filtre = st.selectbox(
+        "Filtrer par mode de transport",
+        ["Tous", "Tramway", "Busway", "Intermodal (Tramway + Busway)"],
+    )
+
+    df_map = df_stations.copy()
+    df_map["mode_principal"] = df_map["modes"].apply(
+        lambda m: "Intermodal" if len(m) > 1 else m[0]
+    )
+    df_map["lignes_str"] = df_map["lignes"].apply(lambda l: ", ".join(l))
+
+    if mode_filtre == "Tramway":
+        df_map = df_map[df_map["modes"].apply(lambda m: "Tramway" in m)]
+    elif mode_filtre == "Busway":
+        df_map = df_map[df_map["modes"].apply(lambda m: "Busway" in m)]
+    elif mode_filtre == "Intermodal (Tramway + Busway)":
+        df_map = df_map[df_map["mode_principal"] == "Intermodal"]
+
+    fig_map = px.scatter_map(
+        df_map,
+        lat="latitude",
+        lon="longitude",
+        color="mode_principal",
+        size="frequentation_estimee_jour",
+        hover_name="nom",
+        hover_data={
+            "quartier": True,
+            "lignes_str": True,
+            "frequentation_estimee_jour": True,
+            "latitude": False,
+            "longitude": False,
+        },
+        zoom=11.3,
+        center={"lat": 33.5731, "lon": -7.6000},
+        map_style="open-street-map",
+        height=600,
+    )
+    st.plotly_chart(fig_map, use_container_width=True)
+
+
+# ============================================================================
+# 3. INFORMATIONS SUR LES STATIONS ET LES LIGNES
+# ============================================================================
+elif page == "🚉 Informations stations et lignes":
+    st.title("🚉 Stations et lignes du réseau")
+
+    tab_lignes, tab_stations = st.tabs(["Lignes (6)", f"Stations ({len(df_stations)})"])
+    with tab_lignes:
+        st.dataframe(
+            df_lignes[
+                [
+                    "ligne_id",
+                    "nom",
+                    "mode",
+                    "operateur",
+                    "longueur_km",
+                    "nombre_stations",
+                    "frequence_pointe_min",
+                    "frequence_creuse_min",
+                    "capacite_vehicule",
+                    "source_donnee",
+                ]
+            ],
+            use_container_width=True,
+        )
+
+    with tab_stations:
+        filtre_quartier = st.selectbox(
+            "Filtrer par quartier",
+            ["Tous"] + sorted(df_stations["quartier"].unique().tolist()),
+        )
+        df_view = df_stations.copy()
+        df_view["lignes_str"] = df_view["lignes"].apply(lambda x: ", ".join(x))
+        df_view["modes_str"] = df_view["modes"].apply(lambda x: ", ".join(x))
+        if filtre_quartier != "Tous":
+            df_view = df_view[df_view["quartier"] == filtre_quartier]
+        st.dataframe(
+            df_view[
+                [
+                    "station_id",
+                    "nom",
+                    "quartier",
+                    "lignes_str",
+                    "modes_str",
+                    "correspondance",
+                    "accessibilite_pmr",
+                    "frequentation_estimee_jour",
+                ]
+            ],
+            use_container_width=True,
+        )
+
+
+# ============================================================================
+# 4. PERTURBATIONS ET RÉSILIENCE
+# ============================================================================
+elif page == "⚠️ Perturbations et résilience":
+    st.title("⚠️ Perturbations et simulation de résilience")
+
+    col_a, col_b = st.columns(2)
+    with col_a:
+        fig_grav = px.histogram(
+            df_perturbations,
+            x="gravite",
+            color="statut",
+            barmode="group",
+            title="Perturbations synthétiques par gravité et statut",
+        )
+        st.plotly_chart(fig_grav, use_container_width=True)
+    with col_b:
+        fig_type = px.pie(df_perturbations, names="type", title="Types d'incidents")
+        st.plotly_chart(fig_type, use_container_width=True)
+
+    st.subheader("Simulation de fermeture de stations")
+    graph = load_graph()
+    station_options = {
+        f"{graph.nodes[nid]['nom']} ({nid})": nid
+        for nid in sorted(graph.nodes(), key=lambda x: graph.nodes[x]["nom"])
+    }
+    default_labels = [
+        lbl
+        for lbl, sid in station_options.items()
+        if sid in {"ST_ABDELMOUMEN", "ST_GARE_CASA_VOYAGEURS", "ST_PLACE_NATIONS_UNIES"}
+    ]
+    selected_labels = st.multiselect(
+        "Stations fermées temporairement :",
+        options=list(station_options.keys()),
+        default=default_labels,
+    )
+    sim = analyze_connectivity_and_resilience(
+        graph, removed_station_ids=[station_options[l] for l in selected_labels]
+    )
+    base, pert = sim["baseline"], sim["simulation_perturbation"]
+
+    c1, c2, c3 = st.columns(3)
+    c1.metric("Composantes connexes", pert["composantes_connexes"], delta=pert["composantes_connexes"] - base["composantes_connexes"], delta_color="inverse")
+    c2.metric("Couverture réseau (%)", f"{pert['couverture_plus_grande_composante_pct']} %")
+    c3.metric("Longueur moyenne (sauts)", pert["longueur_moyenne_chemin_sauts"])
+
+    st.subheader("Perturbations actives sur le réseau")
+    st.dataframe(df_perturbations[df_perturbations["statut"] == "active"], use_container_width=True)
+
+    st.markdown("---")
+    st.subheader("➕ Signaler une nouvelle perturbation")
+    with st.form("add_perturbation_form"):
+        p_col1, p_col2 = st.columns(2)
+        with p_col1:
+            p_titre = st.text_input(
+                "Titre de l'incident (optionnel)",
+                placeholder="Ex : Travaux boulevard Mohammed V",
+            )
+            p_type = st.selectbox(
+                "Type d'incident",
+                [
+                    "Incident technique rame",
+                    "Travaux de voirie",
+                    "Affluence exceptionnelle",
+                    "Coupure d'alimentation électrique",
+                    "Condition météorologique dégradée",
+                    "Incident voyageur",
+                    "Accident tiers sur plateforme",
+                ],
+            )
+            p_gravite = st.selectbox(
+                "Niveau de gravité",
+                ["faible", "moyenne", "haute", "critique"],
+                index=1,
+            )
+        with p_col2:
+            p_lignes = st.multiselect(
+                "Ligne(s) affectée(s)",
+                options=[l["ligne_id"] for l in data["lignes"]],
+                default=["T1"],
+            )
+            station_map_name_to_id = {
+                f"{s['nom']} ({s['station_id']})": s["station_id"]
+                for s in data["stations"]
+            }
+            p_stations_lbls = st.multiselect(
+                "Station(s) affectée(s)",
+                options=list(station_map_name_to_id.keys()),
+            )
+            p_duree = st.number_input("Durée estimée (minutes)", min_value=5, max_value=720, value=45, step=5)
+            p_impact = st.slider("Impact sur la capacité (%)", min_value=10, max_value=100, value=50, step=5)
+
+        submit_pert = st.form_submit_button("Enregistrer la perturbation", type="primary")
+        if submit_pert:
+            if not p_lignes or not p_stations_lbls:
+                st.error("Veuillez sélectionner au moins une ligne et une station affectée.")
+            else:
+                created = add_perturbation(
+                    titre=p_titre,
+                    type_incident=p_type,
+                    gravite=p_gravite,
+                    lignes_affectees=p_lignes,
+                    stations_affectees=[station_map_name_to_id[lbl] for lbl in p_stations_lbls],
+                    duree_estimee_min=int(p_duree),
+                    impact_capacite_pct=int(p_impact),
+                )
+                st.cache_data.clear()
+                st.success(f"Perturbation {created['perturbation_id']} enregistrée et publiée sur le réseau.")
+                st.rerun()
+
+
+# ============================================================================
+# 5. STATISTIQUES ET ANALYSES DU RÉSEAU
+# ============================================================================
+elif page == "📊 Statistiques et analyses du réseau":
+    st.title("📊 Statistiques et analyses du réseau")
+
+    tab_kpi, tab_graph, tab_queries = st.tabs(
+        ["Indicateurs globaux", "Pôles stratégiques", "Analyses détaillées"]
+    )
+
+    with tab_kpi:
+        k1, k2, k3, k4 = st.columns(4)
+        k1.metric("Stations", data["mongo_counts"]["stations"])
+        k2.metric("Lignes", data["mongo_counts"]["lignes"])
+        k3.metric("Trajets (synthétiques)", data["mongo_counts"]["trajets"])
+        k4.metric("Perturbations (synthétiques)", data["mongo_counts"]["perturbations"])
+
+        df_tr_ligne = df_trajets.groupby(["ligne_id", "mode"], as_index=False).agg(
+            nb_trajets=("trajet_id", "count"),
+            passagers_moy=("passagers_estimes", "mean"),
+        )
+        fig_tr = px.bar(
+            df_tr_ligne,
+            x="ligne_id",
+            y="passagers_moy",
+            color="mode",
+            title="Charge moyenne estimée par trajet et par ligne",
+        )
+        st.plotly_chart(fig_tr, use_container_width=True)
+
+    with tab_graph:
+        df_cent = pd.DataFrame(get_cached_centrality())
+        fig_bet = px.bar(
+            df_cent.head(12),
+            x="centralite_intermediarite",
+            y="nom",
+            orientation="h",
+            color="degre",
+            title="Top 12 des stations les plus centrales (intermédiarité)",
+        )
+        fig_bet.update_layout(yaxis={"categoryorder": "total ascending"})
+        st.plotly_chart(fig_bet, use_container_width=True)
+        st.dataframe(df_cent.head(20), use_container_width=True)
+
+    with tab_queries:
+        col_m, col_c = st.columns(2)
+        with col_m:
+            st.subheader("Indicateurs d'exploitation")
+            mongo_res = get_cached_mongo_queries()
+            mq = st.selectbox(
+                "Choisir une analyse :",
+                list(mongo_res.keys()),
+                format_func=lambda k: mongo_res[k]["titre"],
+                key="sel_mongo_analysis",
+            )
+            st.dataframe(pd.DataFrame(mongo_res[mq]["data"]), use_container_width=True, key=f"df_m_{mq}")
+        with col_c:
+            st.subheader("Analyses de topologie")
+            cypher_res = get_cached_cypher_queries()
+            cq = st.selectbox(
+                "Choisir une vue réseau :",
+                list(cypher_res.keys()),
+                format_func=lambda k: cypher_res[k]["titre"],
+                key="sel_cypher_analysis",
+            )
+            st.dataframe(pd.DataFrame(cypher_res[cq]["data"]), use_container_width=True, key=f"df_c_{cq}")
+
+
+# ============================================================================
+# 6. À PROPOS DU SERVICE
+# ============================================================================
+elif page == "📘 À propos du service":
+    st.title("📘 À propos de Mobilité Casablanca")
+    st.markdown(
+        """
+        ### Présentation du service
+        **Mobilité Casablanca** vous permet de planifier vos déplacements sur les réseaux **Casa Tramway**
+        (lignes T1, T2, T3, T4) et **Casa Busway** (lignes BW1, BW2), de consulter les correspondances,
+        de suivre les perturbations en cours et d'évaluer la résilience du réseau urbain.
+
+        - **91 stations** et **6 lignes** structurantes modélisées.
+        - **Calcul d'itinéraires intelligent** prenant en compte les correspondances en station et piétonnes.
+        - **Suivi des perturbations** avec alerte automatique sur les trajets impactés.
+        """
+    )
+    if st.button("Vérifier les performances du moteur d'analyse"):
+        with st.spinner("Analyse des temps de réponse en cours..."):
+            st.json(run_performance_report())

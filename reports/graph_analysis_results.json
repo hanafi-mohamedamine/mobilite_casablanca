@@ -1,0 +1,1361 @@
+{
+  "top_15_stations_strategiques": [
+    {
+      "station_id": "ST_BACHKOU",
+      "nom": "Bachkou",
+      "quartier": "Oasis",
+      "lignes": [
+        "T1"
+      ],
+      "degre": 7,
+      "centralite_degre": 0.0778,
+      "centralite_intermediarite": 0.3121
+    },
+    {
+      "station_id": "ST_DERB_SULTAN",
+      "nom": "Derb Sultan",
+      "quartier": "Derb Sultan",
+      "lignes": [
+        "T3",
+        "T2"
+      ],
+      "degre": 5,
+      "centralite_degre": 0.0556,
+      "centralite_intermediarite": 0.2971
+    },
+    {
+      "station_id": "ST_ABDELMOUMEN",
+      "nom": "Abdelmoumen",
+      "quartier": "Maârif",
+      "lignes": [
+        "T2",
+        "T1"
+      ],
+      "degre": 9,
+      "centralite_degre": 0.1,
+      "centralite_intermediarite": 0.2944
+    },
+    {
+      "station_id": "ST_GARE_DE_L_OASIS",
+      "nom": "Gare de l'Oasis",
+      "quartier": "Oasis",
+      "lignes": [
+        "T1"
+      ],
+      "degre": 7,
+      "centralite_degre": 0.0778,
+      "centralite_intermediarite": 0.2862
+    },
+    {
+      "station_id": "ST_PLACE_SRAGHNA",
+      "nom": "Place Sraghna",
+      "quartier": "Derb Sultan",
+      "lignes": [
+        "T2"
+      ],
+      "degre": 6,
+      "centralite_degre": 0.0667,
+      "centralite_intermediarite": 0.2799
+    },
+    {
+      "station_id": "ST_MEKKA",
+      "nom": "Mekka",
+      "quartier": "Oasis",
+      "lignes": [
+        "T1"
+      ],
+      "degre": 6,
+      "centralite_degre": 0.0667,
+      "centralite_intermediarite": 0.2722
+    },
+    {
+      "station_id": "ST_EL_FIDA",
+      "nom": "El Fida",
+      "quartier": "Mers Sultan",
+      "lignes": [
+        "T2"
+      ],
+      "degre": 5,
+      "centralite_degre": 0.0556,
+      "centralite_intermediarite": 0.2417
+    },
+    {
+      "station_id": "ST_CITE_DE_LA_CULTURE",
+      "nom": "Cité de la Culture",
+      "quartier": "Anfa",
+      "lignes": [
+        "T2"
+      ],
+      "degre": 7,
+      "centralite_degre": 0.0778,
+      "centralite_intermediarite": 0.184
+    },
+    {
+      "station_id": "ST_ANOUAL",
+      "nom": "Anoual",
+      "quartier": "Maârif",
+      "lignes": [
+        "T2"
+      ],
+      "degre": 6,
+      "centralite_degre": 0.0667,
+      "centralite_intermediarite": 0.1838
+    },
+    {
+      "station_id": "ST_CARRIERES_CENTRALES",
+      "nom": "Carrières Centrales",
+      "quartier": "Hay Mohammadi",
+      "lignes": [
+        "T2"
+      ],
+      "degre": 7,
+      "centralite_degre": 0.0778,
+      "centralite_intermediarite": 0.181
+    },
+    {
+      "station_id": "ST_ANFA_PARK",
+      "nom": "Anfa Park",
+      "quartier": "Anfa",
+      "lignes": [
+        "T2"
+      ],
+      "degre": 2,
+      "centralite_degre": 0.0222,
+      "centralite_intermediarite": 0.1673
+    },
+    {
+      "station_id": "ST_LAYMOUNE",
+      "nom": "Laymoune",
+      "quartier": "Hay Hassani",
+      "lignes": [
+        "BW1"
+      ],
+      "degre": 3,
+      "centralite_degre": 0.0333,
+      "centralite_intermediarite": 0.1638
+    },
+    {
+      "station_id": "ST_HOPITAL_MOHAMMED_V",
+      "nom": "Hôpital Mohammed V",
+      "quartier": "Hay Mohammadi",
+      "lignes": [
+        "T2"
+      ],
+      "degre": 8,
+      "centralite_degre": 0.0889,
+      "centralite_intermediarite": 0.1628
+    },
+    {
+      "station_id": "ST_PLACE_FINANCIERE",
+      "nom": "Place Financière",
+      "quartier": "Anfa",
+      "lignes": [
+        "T2"
+      ],
+      "degre": 2,
+      "centralite_degre": 0.0222,
+      "centralite_intermediarite": 0.1501
+    },
+    {
+      "station_id": "ST_AL_QODS",
+      "nom": "Al Qods",
+      "quartier": "Ain Chock",
+      "lignes": [
+        "BW1"
+      ],
+      "degre": 2,
+      "centralite_degre": 0.0222,
+      "centralite_intermediarite": 0.1451
+    }
+  ],
+  "toutes_stations_centralite": [
+    {
+      "station_id": "ST_BACHKOU",
+      "nom": "Bachkou",
+      "quartier": "Oasis",
+      "lignes": [
+        "T1"
+      ],
+      "degre": 7,
+      "centralite_degre": 0.0778,
+      "centralite_intermediarite": 0.3121
+    },
+    {
+      "station_id": "ST_DERB_SULTAN",
+      "nom": "Derb Sultan",
+      "quartier": "Derb Sultan",
+      "lignes": [
+        "T3",
+        "T2"
+      ],
+      "degre": 5,
+      "centralite_degre": 0.0556,
+      "centralite_intermediarite": 0.2971
+    },
+    {
+      "station_id": "ST_ABDELMOUMEN",
+      "nom": "Abdelmoumen",
+      "quartier": "Maârif",
+      "lignes": [
+        "T2",
+        "T1"
+      ],
+      "degre": 9,
+      "centralite_degre": 0.1,
+      "centralite_intermediarite": 0.2944
+    },
+    {
+      "station_id": "ST_GARE_DE_L_OASIS",
+      "nom": "Gare de l'Oasis",
+      "quartier": "Oasis",
+      "lignes": [
+        "T1"
+      ],
+      "degre": 7,
+      "centralite_degre": 0.0778,
+      "centralite_intermediarite": 0.2862
+    },
+    {
+      "station_id": "ST_PLACE_SRAGHNA",
+      "nom": "Place Sraghna",
+      "quartier": "Derb Sultan",
+      "lignes": [
+        "T2"
+      ],
+      "degre": 6,
+      "centralite_degre": 0.0667,
+      "centralite_intermediarite": 0.2799
+    },
+    {
+      "station_id": "ST_MEKKA",
+      "nom": "Mekka",
+      "quartier": "Oasis",
+      "lignes": [
+        "T1"
+      ],
+      "degre": 6,
+      "centralite_degre": 0.0667,
+      "centralite_intermediarite": 0.2722
+    },
+    {
+      "station_id": "ST_EL_FIDA",
+      "nom": "El Fida",
+      "quartier": "Mers Sultan",
+      "lignes": [
+        "T2"
+      ],
+      "degre": 5,
+      "centralite_degre": 0.0556,
+      "centralite_intermediarite": 0.2417
+    },
+    {
+      "station_id": "ST_CITE_DE_LA_CULTURE",
+      "nom": "Cité de la Culture",
+      "quartier": "Anfa",
+      "lignes": [
+        "T2"
+      ],
+      "degre": 7,
+      "centralite_degre": 0.0778,
+      "centralite_intermediarite": 0.184
+    },
+    {
+      "station_id": "ST_ANOUAL",
+      "nom": "Anoual",
+      "quartier": "Maârif",
+      "lignes": [
+        "T2"
+      ],
+      "degre": 6,
+      "centralite_degre": 0.0667,
+      "centralite_intermediarite": 0.1838
+    },
+    {
+      "station_id": "ST_CARRIERES_CENTRALES",
+      "nom": "Carrières Centrales",
+      "quartier": "Hay Mohammadi",
+      "lignes": [
+        "T2"
+      ],
+      "degre": 7,
+      "centralite_degre": 0.0778,
+      "centralite_intermediarite": 0.181
+    },
+    {
+      "station_id": "ST_ANFA_PARK",
+      "nom": "Anfa Park",
+      "quartier": "Anfa",
+      "lignes": [
+        "T2"
+      ],
+      "degre": 2,
+      "centralite_degre": 0.0222,
+      "centralite_intermediarite": 0.1673
+    },
+    {
+      "station_id": "ST_LAYMOUNE",
+      "nom": "Laymoune",
+      "quartier": "Hay Hassani",
+      "lignes": [
+        "BW1"
+      ],
+      "degre": 3,
+      "centralite_degre": 0.0333,
+      "centralite_intermediarite": 0.1638
+    },
+    {
+      "station_id": "ST_HOPITAL_MOHAMMED_V",
+      "nom": "Hôpital Mohammed V",
+      "quartier": "Hay Mohammadi",
+      "lignes": [
+        "T2"
+      ],
+      "degre": 8,
+      "centralite_degre": 0.0889,
+      "centralite_intermediarite": 0.1628
+    },
+    {
+      "station_id": "ST_PLACE_FINANCIERE",
+      "nom": "Place Financière",
+      "quartier": "Anfa",
+      "lignes": [
+        "T2"
+      ],
+      "degre": 2,
+      "centralite_degre": 0.0222,
+      "centralite_intermediarite": 0.1501
+    },
+    {
+      "station_id": "ST_AL_QODS",
+      "nom": "Al Qods",
+      "quartier": "Ain Chock",
+      "lignes": [
+        "BW1"
+      ],
+      "degre": 2,
+      "centralite_degre": 0.0222,
+      "centralite_intermediarite": 0.1451
+    },
+    {
+      "station_id": "ST_PLACE_MOHAMMED_V",
+      "nom": "Place Mohammed V",
+      "quartier": "Centre-Ville",
+      "lignes": [
+        "T1"
+      ],
+      "degre": 10,
+      "centralite_degre": 0.1111,
+      "centralite_intermediarite": 0.1382
+    },
+    {
+      "station_id": "ST_SIDI_ABDERRAHMANE",
+      "nom": "Sidi Abderrahmane",
+      "quartier": "Hay Hassani",
+      "lignes": [
+        "T2"
+      ],
+      "degre": 3,
+      "centralite_degre": 0.0333,
+      "centralite_intermediarite": 0.1348
+    },
+    {
+      "station_id": "ST_CALIFORNIE",
+      "nom": "Californie",
+      "quartier": "Californie",
+      "lignes": [
+        "BW1"
+      ],
+      "degre": 2,
+      "centralite_degre": 0.0222,
+      "centralite_intermediarite": 0.1258
+    },
+    {
+      "station_id": "ST_HASSAN_II",
+      "nom": "Hassan II",
+      "quartier": "Gauthier",
+      "lignes": [
+        "T1"
+      ],
+      "degre": 9,
+      "centralite_degre": 0.1,
+      "centralite_intermediarite": 0.122
+    },
+    {
+      "station_id": "ST_GARE_CASA_VOYAGEURS",
+      "nom": "Gare Casa Voyageurs",
+      "quartier": "Belvédère",
+      "lignes": [
+        "T1",
+        "T4"
+      ],
+      "degre": 7,
+      "centralite_degre": 0.0778,
+      "centralite_intermediarite": 0.1195
+    },
+    {
+      "station_id": "ST_TECHNOPARK",
+      "nom": "Technopark",
+      "quartier": "Sidi Maârouf",
+      "lignes": [
+        "T1"
+      ],
+      "degre": 6,
+      "centralite_degre": 0.0667,
+      "centralite_intermediarite": 0.1137
+    },
+    {
+      "station_id": "ST_HAY_HASSANI",
+      "nom": "Hay Hassani",
+      "quartier": "Hay Hassani",
+      "lignes": [
+        "BW2",
+        "T2"
+      ],
+      "degre": 5,
+      "centralite_degre": 0.0556,
+      "centralite_intermediarite": 0.1094
+    },
+    {
+      "station_id": "ST_IDRISSIA",
+      "nom": "Idrissia",
+      "quartier": "Ben M'Sick",
+      "lignes": [
+        "T3"
+      ],
+      "degre": 4,
+      "centralite_degre": 0.0444,
+      "centralite_intermediarite": 0.1061
+    },
+    {
+      "station_id": "ST_IBN_TACHFINE",
+      "nom": "Ibn Tachfine",
+      "quartier": "Roches Noires",
+      "lignes": [
+        "T4"
+      ],
+      "degre": 7,
+      "centralite_degre": 0.0778,
+      "centralite_intermediarite": 0.1061
+    },
+    {
+      "station_id": "ST_TADDART",
+      "nom": "Taddart",
+      "quartier": "Ain Chock",
+      "lignes": [
+        "BW1"
+      ],
+      "degre": 2,
+      "centralite_degre": 0.0222,
+      "centralite_intermediarite": 0.1061
+    },
+    {
+      "station_id": "ST_BD_GHANDI",
+      "nom": "Bd Ghandi",
+      "quartier": "Maârif",
+      "lignes": [
+        "T2"
+      ],
+      "degre": 9,
+      "centralite_degre": 0.1,
+      "centralite_intermediarite": 0.1039
+    },
+    {
+      "station_id": "ST_RIVIERA",
+      "nom": "Riviera",
+      "quartier": "Maârif",
+      "lignes": [
+        "T2"
+      ],
+      "degre": 7,
+      "centralite_degre": 0.0778,
+      "centralite_intermediarite": 0.103
+    },
+    {
+      "station_id": "ST_LES_HOPITAUX",
+      "nom": "Les Hôpitaux",
+      "quartier": "Quartier des Hôpitaux",
+      "lignes": [
+        "T1"
+      ],
+      "degre": 9,
+      "centralite_degre": 0.1,
+      "centralite_intermediarite": 0.0999
+    },
+    {
+      "station_id": "ST_MERS_SULTAN",
+      "nom": "Mers Sultan",
+      "quartier": "Mers Sultan",
+      "lignes": [
+        "T4"
+      ],
+      "degre": 10,
+      "centralite_degre": 0.1111,
+      "centralite_intermediarite": 0.0979
+    },
+    {
+      "station_id": "ST_ALI_YAATA",
+      "nom": "Ali Yaata",
+      "quartier": "Roches Noires",
+      "lignes": [
+        "T1"
+      ],
+      "degre": 4,
+      "centralite_degre": 0.0444,
+      "centralite_intermediarite": 0.0959
+    },
+    {
+      "station_id": "ST_ACHOUHADA",
+      "nom": "Achouhada",
+      "quartier": "Hay Mohammadi",
+      "lignes": [
+        "T1"
+      ],
+      "degre": 6,
+      "centralite_degre": 0.0667,
+      "centralite_intermediarite": 0.0909
+    },
+    {
+      "station_id": "ST_ATTACHAROUK",
+      "nom": "Attacharouk",
+      "quartier": "Sidi Moumen",
+      "lignes": [
+        "T1"
+      ],
+      "degre": 4,
+      "centralite_degre": 0.0444,
+      "centralite_intermediarite": 0.0859
+    },
+    {
+      "station_id": "ST_BEN_M_SICK",
+      "nom": "Ben M'Sick",
+      "quartier": "Ben M'Sick",
+      "lignes": [
+        "T3"
+      ],
+      "degre": 2,
+      "centralite_degre": 0.0222,
+      "centralite_intermediarite": 0.0859
+    },
+    {
+      "station_id": "ST_OULED_ZIANE_EST",
+      "nom": "Ouled Ziane Est",
+      "quartier": "Ben M'Sick",
+      "lignes": [
+        "T4"
+      ],
+      "degre": 2,
+      "centralite_degre": 0.0222,
+      "centralite_intermediarite": 0.0859
+    },
+    {
+      "station_id": "ST_AIN_CHOCK",
+      "nom": "Ain Chock",
+      "quartier": "Ain Chock",
+      "lignes": [
+        "BW1"
+      ],
+      "degre": 2,
+      "centralite_degre": 0.0222,
+      "centralite_intermediarite": 0.0859
+    },
+    {
+      "station_id": "ST_ZENITH",
+      "nom": "Zénith",
+      "quartier": "Sidi Maârouf",
+      "lignes": [
+        "T1"
+      ],
+      "degre": 3,
+      "centralite_degre": 0.0333,
+      "centralite_intermediarite": 0.0753
+    },
+    {
+      "station_id": "ST_GARAGE_ALLAL",
+      "nom": "Garage Allal",
+      "quartier": "Ben M'Sick",
+      "lignes": [
+        "T3"
+      ],
+      "degre": 4,
+      "centralite_degre": 0.0444,
+      "centralite_intermediarite": 0.0722
+    },
+    {
+      "station_id": "ST_GRANDE_CEINTURE",
+      "nom": "Grande Ceinture",
+      "quartier": "Roches Noires",
+      "lignes": [
+        "T1"
+      ],
+      "degre": 4,
+      "centralite_degre": 0.0444,
+      "centralite_intermediarite": 0.0692
+    },
+    {
+      "station_id": "ST_CITE_DE_L_AIR",
+      "nom": "Cité de l'Air",
+      "quartier": "Sidi Maârouf",
+      "lignes": [
+        "BW1",
+        "T1"
+      ],
+      "degre": 5,
+      "centralite_degre": 0.0556,
+      "centralite_intermediarite": 0.0667
+    },
+    {
+      "station_id": "ST_FORCES_AUXILIAIRES",
+      "nom": "Forces Auxiliaires",
+      "quartier": "Sidi Moumen",
+      "lignes": [
+        "T1"
+      ],
+      "degre": 2,
+      "centralite_degre": 0.0222,
+      "centralite_intermediarite": 0.0652
+    },
+    {
+      "station_id": "ST_PREFECTURE_AIN_SEBAA",
+      "nom": "Préfecture Ain Sebaa",
+      "quartier": "Ain Sebaa",
+      "lignes": [
+        "T2"
+      ],
+      "degre": 3,
+      "centralite_degre": 0.0333,
+      "centralite_intermediarite": 0.0652
+    },
+    {
+      "station_id": "ST_SBATA",
+      "nom": "Sbata",
+      "quartier": "Sbata",
+      "lignes": [
+        "T3"
+      ],
+      "degre": 2,
+      "centralite_degre": 0.0222,
+      "centralite_intermediarite": 0.0652
+    },
+    {
+      "station_id": "ST_AL_FALAH",
+      "nom": "Al Falah",
+      "quartier": "Moulay Rachid",
+      "lignes": [
+        "T4"
+      ],
+      "degre": 2,
+      "centralite_degre": 0.0222,
+      "centralite_intermediarite": 0.0652
+    },
+    {
+      "station_id": "ST_SIDI_OTHMANE",
+      "nom": "Sidi Othmane",
+      "quartier": "Sidi Othmane",
+      "lignes": [
+        "BW1"
+      ],
+      "degre": 2,
+      "centralite_degre": 0.0222,
+      "centralite_intermediarite": 0.0652
+    },
+    {
+      "station_id": "ST_OULFA",
+      "nom": "Oulfa",
+      "quartier": "Hay Hassani",
+      "lignes": [
+        "BW2"
+      ],
+      "degre": 2,
+      "centralite_degre": 0.0222,
+      "centralite_intermediarite": 0.0652
+    },
+    {
+      "station_id": "ST_BEAUSEJOUR",
+      "nom": "Beauséjour",
+      "quartier": "Maârif",
+      "lignes": [
+        "T2"
+      ],
+      "degre": 4,
+      "centralite_degre": 0.0444,
+      "centralite_intermediarite": 0.0643
+    },
+    {
+      "station_id": "ST_HAY_MOHAMMADI",
+      "nom": "Hay Mohammadi",
+      "quartier": "Hay Mohammadi",
+      "lignes": [
+        "T1"
+      ],
+      "degre": 6,
+      "centralite_degre": 0.0667,
+      "centralite_intermediarite": 0.0622
+    },
+    {
+      "station_id": "ST_BAHMAD",
+      "nom": "Bahmad",
+      "quartier": "Roches Noires",
+      "lignes": [
+        "T1"
+      ],
+      "degre": 4,
+      "centralite_degre": 0.0444,
+      "centralite_intermediarite": 0.0596
+    },
+    {
+      "station_id": "ST_HOPITAL_AL_MANSOUR",
+      "nom": "Hôpital Al Mansour",
+      "quartier": "Hay Mohammadi",
+      "lignes": [
+        "T1"
+      ],
+      "degre": 8,
+      "centralite_degre": 0.0889,
+      "centralite_intermediarite": 0.0574
+    },
+    {
+      "station_id": "ST_LITTORAL",
+      "nom": "Littoral",
+      "quartier": "Ain Diab",
+      "lignes": [
+        "T2"
+      ],
+      "degre": 4,
+      "centralite_degre": 0.0444,
+      "centralite_intermediarite": 0.0546
+    },
+    {
+      "station_id": "ST_EL_HAJEB",
+      "nom": "El Hajeb",
+      "quartier": "Hay Hassani",
+      "lignes": [
+        "BW2"
+      ],
+      "degre": 6,
+      "centralite_degre": 0.0667,
+      "centralite_intermediarite": 0.0472
+    },
+    {
+      "station_id": "ST_MOULAY_RACHID",
+      "nom": "Moulay Rachid",
+      "quartier": "Sidi Moumen",
+      "lignes": [
+        "T1"
+      ],
+      "degre": 2,
+      "centralite_degre": 0.0222,
+      "centralite_intermediarite": 0.0439
+    },
+    {
+      "station_id": "ST_AIN_SEBAA",
+      "nom": "Ain Sebaa",
+      "quartier": "Ain Sebaa",
+      "lignes": [
+        "T2"
+      ],
+      "degre": 2,
+      "centralite_degre": 0.0222,
+      "centralite_intermediarite": 0.0439
+    },
+    {
+      "station_id": "ST_BOULEVARD_AL_QODS",
+      "nom": "Boulevard Al Qods",
+      "quartier": "Sbata",
+      "lignes": [
+        "T3"
+      ],
+      "degre": 2,
+      "centralite_degre": 0.0222,
+      "centralite_intermediarite": 0.0439
+    },
+    {
+      "station_id": "ST_HAY_MOULAY_RACHID",
+      "nom": "Hay Moulay Rachid",
+      "quartier": "Moulay Rachid",
+      "lignes": [
+        "T4"
+      ],
+      "degre": 2,
+      "centralite_degre": 0.0222,
+      "centralite_intermediarite": 0.0439
+    },
+    {
+      "station_id": "ST_AL_AZHAR",
+      "nom": "Al Azhar",
+      "quartier": "Sidi Othmane",
+      "lignes": [
+        "BW1"
+      ],
+      "degre": 2,
+      "centralite_degre": 0.0222,
+      "centralite_intermediarite": 0.0439
+    },
+    {
+      "station_id": "ST_DAR_BOUAZZA_CARREFOUR",
+      "nom": "Dar Bouazza Carrefour",
+      "quartier": "Errahma",
+      "lignes": [
+        "BW2"
+      ],
+      "degre": 2,
+      "centralite_degre": 0.0222,
+      "centralite_intermediarite": 0.0439
+    },
+    {
+      "station_id": "ST_FACULTES",
+      "nom": "Facultés",
+      "quartier": "Sidi Maârouf",
+      "lignes": [
+        "T1"
+      ],
+      "degre": 3,
+      "centralite_degre": 0.0333,
+      "centralite_intermediarite": 0.0437
+    },
+    {
+      "station_id": "ST_PLACE_NATIONS_UNIES",
+      "nom": "Place Nations Unies",
+      "quartier": "Centre-Ville",
+      "lignes": [
+        "T1",
+        "T3"
+      ],
+      "degre": 11,
+      "centralite_degre": 0.1222,
+      "centralite_intermediarite": 0.0369
+    },
+    {
+      "station_id": "ST_LIDO",
+      "nom": "Lido",
+      "quartier": "Ain Diab",
+      "lignes": [
+        "T2"
+      ],
+      "degre": 4,
+      "centralite_degre": 0.0444,
+      "centralite_intermediarite": 0.0247
+    },
+    {
+      "station_id": "ST_PLACE_AL_YASSIR",
+      "nom": "Place Al Yassir",
+      "quartier": "Belvédère",
+      "lignes": [
+        "T1"
+      ],
+      "degre": 8,
+      "centralite_degre": 0.0889,
+      "centralite_intermediarite": 0.0225
+    },
+    {
+      "station_id": "ST_ENNASSIM",
+      "nom": "Ennassim",
+      "quartier": "Sidi Moumen",
+      "lignes": [
+        "T1"
+      ],
+      "degre": 2,
+      "centralite_degre": 0.0222,
+      "centralite_intermediarite": 0.0222
+    },
+    {
+      "station_id": "ST_AEROPOLE",
+      "nom": "Aéropole",
+      "quartier": "Sidi Bernoussi",
+      "lignes": [
+        "T2"
+      ],
+      "degre": 2,
+      "centralite_degre": 0.0222,
+      "centralite_intermediarite": 0.0222
+    },
+    {
+      "station_id": "ST_HAY_SALAMA",
+      "nom": "Hay Salama",
+      "quartier": "Moulay Rachid",
+      "lignes": [
+        "T3"
+      ],
+      "degre": 2,
+      "centralite_degre": 0.0222,
+      "centralite_intermediarite": 0.0222
+    },
+    {
+      "station_id": "ST_CAMPUS_MOULAY_RACHID",
+      "nom": "Campus Moulay Rachid",
+      "quartier": "Moulay Rachid",
+      "lignes": [
+        "T4"
+      ],
+      "degre": 2,
+      "centralite_degre": 0.0222,
+      "centralite_intermediarite": 0.0222
+    },
+    {
+      "station_id": "ST_SALMIA_1",
+      "nom": "Salmia 1",
+      "quartier": "Salmia",
+      "lignes": [
+        "BW1"
+      ],
+      "degre": 2,
+      "centralite_degre": 0.0222,
+      "centralite_intermediarite": 0.0222
+    },
+    {
+      "station_id": "ST_ERRAHMA_SUD",
+      "nom": "Errahma Sud",
+      "quartier": "Errahma",
+      "lignes": [
+        "BW2"
+      ],
+      "degre": 2,
+      "centralite_degre": 0.0222,
+      "centralite_intermediarite": 0.0222
+    },
+    {
+      "station_id": "ST_UNIVERSITE_HASSAN_II",
+      "nom": "Université Hassan II",
+      "quartier": "Lissasfa",
+      "lignes": [
+        "T1"
+      ],
+      "degre": 2,
+      "centralite_degre": 0.0222,
+      "centralite_intermediarite": 0.022
+    },
+    {
+      "station_id": "ST_LA_RESISTANCE",
+      "nom": "La Résistance",
+      "quartier": "Centre-Ville",
+      "lignes": [
+        "T1"
+      ],
+      "degre": 9,
+      "centralite_degre": 0.1,
+      "centralite_intermediarite": 0.0158
+    },
+    {
+      "station_id": "ST_MOHAMMED_DIOURI",
+      "nom": "Mohammed Diouri",
+      "quartier": "Centre-Ville",
+      "lignes": [
+        "T1"
+      ],
+      "degre": 10,
+      "centralite_degre": 0.1111,
+      "centralite_intermediarite": 0.0152
+    },
+    {
+      "station_id": "ST_OMAR_AL_KHIAM",
+      "nom": "Omar Al Khiam",
+      "quartier": "Beauséjour",
+      "lignes": [
+        "BW1",
+        "BW2"
+      ],
+      "degre": 8,
+      "centralite_degre": 0.0889,
+      "centralite_intermediarite": 0.015
+    },
+    {
+      "station_id": "ST_SYNDICAT",
+      "nom": "Syndicat",
+      "quartier": "Ain Diab",
+      "lignes": [
+        "T2"
+      ],
+      "degre": 3,
+      "centralite_degre": 0.0333,
+      "centralite_intermediarite": 0.0133
+    },
+    {
+      "station_id": "ST_BD_MOHAMMED_VI",
+      "nom": "Bd Mohammed VI",
+      "quartier": "Mers Sultan",
+      "lignes": [
+        "T3"
+      ],
+      "degre": 11,
+      "centralite_degre": 0.1222,
+      "centralite_intermediarite": 0.0115
+    },
+    {
+      "station_id": "ST_OKBA_IBNOU_NAFIAA",
+      "nom": "Okba Ibnou Nafiaa",
+      "quartier": "Sidi Moumen",
+      "lignes": [
+        "T1"
+      ],
+      "degre": 5,
+      "centralite_degre": 0.0556,
+      "centralite_intermediarite": 0.0012
+    },
+    {
+      "station_id": "ST_SIDI_MOUMEN",
+      "nom": "Sidi Moumen",
+      "quartier": "Sidi Moumen",
+      "lignes": [
+        "T1"
+      ],
+      "degre": 1,
+      "centralite_degre": 0.0111,
+      "centralite_intermediarite": 0.0
+    },
+    {
+      "station_id": "ST_HAY_RAJA",
+      "nom": "Hay Raja",
+      "quartier": "Hay Mohammadi",
+      "lignes": [
+        "T1"
+      ],
+      "degre": 6,
+      "centralite_degre": 0.0667,
+      "centralite_intermediarite": 0.0
+    },
+    {
+      "station_id": "ST_MARCHE_CENTRAL",
+      "nom": "Marché Central",
+      "quartier": "Centre-Ville",
+      "lignes": [
+        "T1"
+      ],
+      "degre": 10,
+      "centralite_degre": 0.1111,
+      "centralite_intermediarite": 0.0
+    },
+    {
+      "station_id": "ST_FACULTE_DE_MEDECINE",
+      "nom": "Faculté de Médecine",
+      "quartier": "Quartier des Hôpitaux",
+      "lignes": [
+        "T1"
+      ],
+      "degre": 8,
+      "centralite_degre": 0.0889,
+      "centralite_intermediarite": 0.0
+    },
+    {
+      "station_id": "ST_PANORAMIQUE",
+      "nom": "Panoramique",
+      "quartier": "Californie",
+      "lignes": [
+        "T1"
+      ],
+      "degre": 5,
+      "centralite_degre": 0.0556,
+      "centralite_intermediarite": 0.0
+    },
+    {
+      "station_id": "ST_LISSASFA",
+      "nom": "Lissasfa",
+      "quartier": "Lissasfa",
+      "lignes": [
+        "T1",
+        "BW2"
+      ],
+      "degre": 2,
+      "centralite_degre": 0.0222,
+      "centralite_intermediarite": 0.0
+    },
+    {
+      "station_id": "ST_AIN_DIAB_PLAGE",
+      "nom": "Ain Diab Plage",
+      "quartier": "Ain Diab",
+      "lignes": [
+        "T2"
+      ],
+      "degre": 2,
+      "centralite_degre": 0.0222,
+      "centralite_intermediarite": 0.0
+    },
+    {
+      "station_id": "ST_SIDI_BERNOUSSI",
+      "nom": "Sidi Bernoussi",
+      "quartier": "Sidi Bernoussi",
+      "lignes": [
+        "T2"
+      ],
+      "degre": 1,
+      "centralite_degre": 0.0111,
+      "centralite_intermediarite": 0.0
+    },
+    {
+      "station_id": "ST_GARE_CASA_PORT",
+      "nom": "Gare Casa Port",
+      "quartier": "Centre-Ville",
+      "lignes": [
+        "T3"
+      ],
+      "degre": 7,
+      "centralite_degre": 0.0778,
+      "centralite_intermediarite": 0.0
+    },
+    {
+      "station_id": "ST_PLACE_DE_LA_VICTOIRE",
+      "nom": "Place de la Victoire",
+      "quartier": "Mers Sultan",
+      "lignes": [
+        "T3",
+        "T4"
+      ],
+      "degre": 9,
+      "centralite_degre": 0.1,
+      "centralite_intermediarite": 0.0
+    },
+    {
+      "station_id": "ST_OULAD_ZIANE",
+      "nom": "Oulad Ziane",
+      "quartier": "Derb Sultan",
+      "lignes": [
+        "T3"
+      ],
+      "degre": 4,
+      "centralite_degre": 0.0444,
+      "centralite_intermediarite": 0.0
+    },
+    {
+      "station_id": "ST_HAY_EL_WAHDA",
+      "nom": "Hay El Wahda",
+      "quartier": "Moulay Rachid",
+      "lignes": [
+        "T3"
+      ],
+      "degre": 1,
+      "centralite_degre": 0.0111,
+      "centralite_intermediarite": 0.0
+    },
+    {
+      "station_id": "ST_PARC_DE_LA_LIGUE_ARABE",
+      "nom": "Parc de la Ligue Arabe",
+      "quartier": "Centre-Ville",
+      "lignes": [
+        "T4"
+      ],
+      "degre": 8,
+      "centralite_degre": 0.0889,
+      "centralite_intermediarite": 0.0
+    },
+    {
+      "station_id": "ST_MOHAMMED_ERRADI",
+      "nom": "Mohammed Erradi",
+      "quartier": "Moulay Rachid",
+      "lignes": [
+        "T4"
+      ],
+      "degre": 1,
+      "centralite_degre": 0.0111,
+      "centralite_intermediarite": 0.0
+    },
+    {
+      "station_id": "ST_SALMIA_2",
+      "nom": "Salmia 2",
+      "quartier": "Salmia",
+      "lignes": [
+        "BW1"
+      ],
+      "degre": 1,
+      "centralite_degre": 0.0111,
+      "centralite_intermediarite": 0.0
+    },
+    {
+      "station_id": "ST_ERRAHMA_CENTRE",
+      "nom": "Errahma Centre",
+      "quartier": "Errahma",
+      "lignes": [
+        "BW2"
+      ],
+      "degre": 1,
+      "centralite_degre": 0.0111,
+      "centralite_intermediarite": 0.0
+    },
+    {
+      "station_id": "ST_SIDI_MAAROUF",
+      "nom": "Sidi Maârouf",
+      "quartier": "Sidi Maârouf",
+      "lignes": [
+        "BW2"
+      ],
+      "degre": 6,
+      "centralite_degre": 0.0667,
+      "centralite_intermediarite": 0.0
+    }
+  ],
+  "resilience_et_connectivite": {
+    "algorithme_utilise": "NetworkX (données extraites de Neo4j ; GDS non installé)",
+    "baseline": {
+      "nb_stations": 91,
+      "nb_liaisons": 212,
+      "composantes_connexes": 1,
+      "taille_plus_grande_composante": 91,
+      "couverture_plus_grande_composante_pct": 100.0,
+      "longueur_moyenne_chemin_sauts": 6.49,
+      "points_articulation_critiques": [
+        {
+          "station_id": "ST_SALMIA_1",
+          "nom": "Salmia 1",
+          "quartier": "Salmia"
+        },
+        {
+          "station_id": "ST_AL_AZHAR",
+          "nom": "Al Azhar",
+          "quartier": "Sidi Othmane"
+        },
+        {
+          "station_id": "ST_SIDI_OTHMANE",
+          "nom": "Sidi Othmane",
+          "quartier": "Sidi Othmane"
+        },
+        {
+          "station_id": "ST_AIN_CHOCK",
+          "nom": "Ain Chock",
+          "quartier": "Ain Chock"
+        },
+        {
+          "station_id": "ST_TADDART",
+          "nom": "Taddart",
+          "quartier": "Ain Chock"
+        },
+        {
+          "station_id": "ST_CALIFORNIE",
+          "nom": "Californie",
+          "quartier": "Californie"
+        },
+        {
+          "station_id": "ST_AL_QODS",
+          "nom": "Al Qods",
+          "quartier": "Ain Chock"
+        },
+        {
+          "station_id": "ST_LAYMOUNE",
+          "nom": "Laymoune",
+          "quartier": "Hay Hassani"
+        },
+        {
+          "station_id": "ST_ERRAHMA_SUD",
+          "nom": "Errahma Sud",
+          "quartier": "Errahma"
+        },
+        {
+          "station_id": "ST_DAR_BOUAZZA_CARREFOUR",
+          "nom": "Dar Bouazza Carrefour",
+          "quartier": "Errahma"
+        },
+        {
+          "station_id": "ST_OULFA",
+          "nom": "Oulfa",
+          "quartier": "Hay Hassani"
+        },
+        {
+          "station_id": "ST_HAY_HASSANI",
+          "nom": "Hay Hassani",
+          "quartier": "Hay Hassani"
+        },
+        {
+          "station_id": "ST_CAMPUS_MOULAY_RACHID",
+          "nom": "Campus Moulay Rachid",
+          "quartier": "Moulay Rachid"
+        },
+        {
+          "station_id": "ST_HAY_MOULAY_RACHID",
+          "nom": "Hay Moulay Rachid",
+          "quartier": "Moulay Rachid"
+        },
+        {
+          "station_id": "ST_AL_FALAH",
+          "nom": "Al Falah",
+          "quartier": "Moulay Rachid"
+        },
+        {
+          "station_id": "ST_OULED_ZIANE_EST",
+          "nom": "Ouled Ziane Est",
+          "quartier": "Ben M'Sick"
+        },
+        {
+          "station_id": "ST_IBN_TACHFINE",
+          "nom": "Ibn Tachfine",
+          "quartier": "Roches Noires"
+        },
+        {
+          "station_id": "ST_HAY_SALAMA",
+          "nom": "Hay Salama",
+          "quartier": "Moulay Rachid"
+        },
+        {
+          "station_id": "ST_BOULEVARD_AL_QODS",
+          "nom": "Boulevard Al Qods",
+          "quartier": "Sbata"
+        },
+        {
+          "station_id": "ST_SBATA",
+          "nom": "Sbata",
+          "quartier": "Sbata"
+        },
+        {
+          "station_id": "ST_BEN_M_SICK",
+          "nom": "Ben M'Sick",
+          "quartier": "Ben M'Sick"
+        },
+        {
+          "station_id": "ST_IDRISSIA",
+          "nom": "Idrissia",
+          "quartier": "Ben M'Sick"
+        },
+        {
+          "station_id": "ST_AEROPOLE",
+          "nom": "Aéropole",
+          "quartier": "Sidi Bernoussi"
+        },
+        {
+          "station_id": "ST_AIN_SEBAA",
+          "nom": "Ain Sebaa",
+          "quartier": "Ain Sebaa"
+        },
+        {
+          "station_id": "ST_PREFECTURE_AIN_SEBAA",
+          "nom": "Préfecture Ain Sebaa",
+          "quartier": "Ain Sebaa"
+        },
+        {
+          "station_id": "ST_ATTACHAROUK",
+          "nom": "Attacharouk",
+          "quartier": "Sidi Moumen"
+        },
+        {
+          "station_id": "ST_FORCES_AUXILIAIRES",
+          "nom": "Forces Auxiliaires",
+          "quartier": "Sidi Moumen"
+        },
+        {
+          "station_id": "ST_MOULAY_RACHID",
+          "nom": "Moulay Rachid",
+          "quartier": "Sidi Moumen"
+        },
+        {
+          "station_id": "ST_ENNASSIM",
+          "nom": "Ennassim",
+          "quartier": "Sidi Moumen"
+        }
+      ]
+    },
+    "simulation_perturbation": {
+      "stations_supprimees": [
+        {
+          "station_id": "ST_BACHKOU",
+          "nom": "Bachkou"
+        },
+        {
+          "station_id": "ST_DERB_SULTAN",
+          "nom": "Derb Sultan"
+        },
+        {
+          "station_id": "ST_ABDELMOUMEN",
+          "nom": "Abdelmoumen"
+        }
+      ],
+      "composantes_connexes": 1,
+      "taille_plus_grande_composante": 88,
+      "couverture_plus_grande_composante_pct": 96.7,
+      "longueur_moyenne_chemin_sauts": 8.84
+    }
+  }
+}

@@ -1,0 +1,1034 @@
+{
+  "q1_stations_ligne_t1": {
+    "titre": "Q1 — Stations desservies par la ligne T1",
+    "cypher": "MATCH (s:Station)-[:BELONGS_TO]->(l:Ligne {ligne_id: 'T1'})\n        RETURN s.station_id AS station_id, s.nom AS station, s.quartier AS quartier,\n               s.frequentation_estimee_jour AS frequentation\n        ORDER BY s.frequentation_estimee_jour DESC",
+    "data": [
+      {
+        "station_id": "ST_PLACE_NATIONS_UNIES",
+        "station": "Place Nations Unies",
+        "quartier": "Centre-Ville",
+        "frequentation": 12091
+      },
+      {
+        "station_id": "ST_GARE_CASA_VOYAGEURS",
+        "station": "Gare Casa Voyageurs",
+        "quartier": "Belvédère",
+        "frequentation": 12078
+      },
+      {
+        "station_id": "ST_ABDELMOUMEN",
+        "station": "Abdelmoumen",
+        "quartier": "Maârif",
+        "frequentation": 11954
+      },
+      {
+        "station_id": "ST_LISSASFA",
+        "station": "Lissasfa",
+        "quartier": "Lissasfa",
+        "frequentation": 10306
+      },
+      {
+        "station_id": "ST_CITE_DE_L_AIR",
+        "station": "Cité de l'Air",
+        "quartier": "Sidi Maârouf",
+        "frequentation": 9959
+      },
+      {
+        "station_id": "ST_PLACE_AL_YASSIR",
+        "station": "Place Al Yassir",
+        "quartier": "Belvédère",
+        "frequentation": 7609
+      },
+      {
+        "station_id": "ST_LA_RESISTANCE",
+        "station": "La Résistance",
+        "quartier": "Centre-Ville",
+        "frequentation": 7264
+      },
+      {
+        "station_id": "ST_PLACE_MOHAMMED_V",
+        "station": "Place Mohammed V",
+        "quartier": "Centre-Ville",
+        "frequentation": 6847
+      },
+      {
+        "station_id": "ST_MOHAMMED_DIOURI",
+        "station": "Mohammed Diouri",
+        "quartier": "Centre-Ville",
+        "frequentation": 6465
+      },
+      {
+        "station_id": "ST_MARCHE_CENTRAL",
+        "station": "Marché Central",
+        "quartier": "Centre-Ville",
+        "frequentation": 6461
+      },
+      {
+        "station_id": "ST_FORCES_AUXILIAIRES",
+        "station": "Forces Auxiliaires",
+        "quartier": "Sidi Moumen",
+        "frequentation": 5118
+      },
+      {
+        "station_id": "ST_GRANDE_CEINTURE",
+        "station": "Grande Ceinture",
+        "quartier": "Roches Noires",
+        "frequentation": 5116
+      },
+      {
+        "station_id": "ST_HAY_MOHAMMADI",
+        "station": "Hay Mohammadi",
+        "quartier": "Hay Mohammadi",
+        "frequentation": 5108
+      },
+      {
+        "station_id": "ST_GARE_DE_L_OASIS",
+        "station": "Gare de l'Oasis",
+        "quartier": "Oasis",
+        "frequentation": 5066
+      },
+      {
+        "station_id": "ST_TECHNOPARK",
+        "station": "Technopark",
+        "quartier": "Sidi Maârouf",
+        "frequentation": 5036
+      },
+      {
+        "station_id": "ST_ALI_YAATA",
+        "station": "Ali Yaata",
+        "quartier": "Roches Noires",
+        "frequentation": 4985
+      },
+      {
+        "station_id": "ST_PANORAMIQUE",
+        "station": "Panoramique",
+        "quartier": "Californie",
+        "frequentation": 4930
+      },
+      {
+        "station_id": "ST_SIDI_MOUMEN",
+        "station": "Sidi Moumen",
+        "quartier": "Sidi Moumen",
+        "frequentation": 4909
+      },
+      {
+        "station_id": "ST_FACULTE_DE_MEDECINE",
+        "station": "Faculté de Médecine",
+        "quartier": "Quartier des Hôpitaux",
+        "frequentation": 4832
+      },
+      {
+        "station_id": "ST_BACHKOU",
+        "station": "Bachkou",
+        "quartier": "Oasis",
+        "frequentation": 4749
+      },
+      {
+        "station_id": "ST_BAHMAD",
+        "station": "Bahmad",
+        "quartier": "Roches Noires",
+        "frequentation": 4716
+      },
+      {
+        "station_id": "ST_ZENITH",
+        "station": "Zénith",
+        "quartier": "Sidi Maârouf",
+        "frequentation": 4716
+      },
+      {
+        "station_id": "ST_LES_HOPITAUX",
+        "station": "Les Hôpitaux",
+        "quartier": "Quartier des Hôpitaux",
+        "frequentation": 4634
+      },
+      {
+        "station_id": "ST_UNIVERSITE_HASSAN_II",
+        "station": "Université Hassan II",
+        "quartier": "Lissasfa",
+        "frequentation": 4519
+      },
+      {
+        "station_id": "ST_ATTACHAROUK",
+        "station": "Attacharouk",
+        "quartier": "Sidi Moumen",
+        "frequentation": 4163
+      },
+      {
+        "station_id": "ST_OKBA_IBNOU_NAFIAA",
+        "station": "Okba Ibnou Nafiaa",
+        "quartier": "Sidi Moumen",
+        "frequentation": 4101
+      },
+      {
+        "station_id": "ST_HASSAN_II",
+        "station": "Hassan II",
+        "quartier": "Gauthier",
+        "frequentation": 4076
+      },
+      {
+        "station_id": "ST_HAY_RAJA",
+        "station": "Hay Raja",
+        "quartier": "Hay Mohammadi",
+        "frequentation": 4057
+      },
+      {
+        "station_id": "ST_FACULTES",
+        "station": "Facultés",
+        "quartier": "Sidi Maârouf",
+        "frequentation": 4051
+      },
+      {
+        "station_id": "ST_MEKKA",
+        "station": "Mekka",
+        "quartier": "Oasis",
+        "frequentation": 4007
+      },
+      {
+        "station_id": "ST_HOPITAL_AL_MANSOUR",
+        "station": "Hôpital Al Mansour",
+        "quartier": "Hay Mohammadi",
+        "frequentation": 3885
+      },
+      {
+        "station_id": "ST_ENNASSIM",
+        "station": "Ennassim",
+        "quartier": "Sidi Moumen",
+        "frequentation": 3828
+      },
+      {
+        "station_id": "ST_ACHOUHADA",
+        "station": "Achouhada",
+        "quartier": "Hay Mohammadi",
+        "frequentation": 3809
+      },
+      {
+        "station_id": "ST_MOULAY_RACHID",
+        "station": "Moulay Rachid",
+        "quartier": "Sidi Moumen",
+        "frequentation": 3651
+      }
+    ]
+  },
+  "q2_voisins_abdelmoumen": {
+    "titre": "Q2 — Stations directement connectées à Abdelmoumen",
+    "cypher": "MATCH (s:Station {station_id: 'ST_ABDELMOUMEN'})-[r:NEXT_TO|CONNECTED_TO]->(voisin:Station)\n        RETURN voisin.station_id AS station_id, voisin.nom AS voisin,\n               type(r) AS relation, r.distance_km AS distance_km\n        ORDER BY distance_km ASC",
+    "data": [
+      {
+        "station_id": "ST_BACHKOU",
+        "voisin": "Bachkou",
+        "relation": "CONNECTED_TO",
+        "distance_km": 0.51
+      },
+      {
+        "station_id": "ST_FACULTE_DE_MEDECINE",
+        "voisin": "Faculté de Médecine",
+        "relation": "CONNECTED_TO",
+        "distance_km": 0.51
+      },
+      {
+        "station_id": "ST_BACHKOU",
+        "voisin": "Bachkou",
+        "relation": "NEXT_TO",
+        "distance_km": 0.51
+      },
+      {
+        "station_id": "ST_FACULTE_DE_MEDECINE",
+        "voisin": "Faculté de Médecine",
+        "relation": "NEXT_TO",
+        "distance_km": 0.51
+      },
+      {
+        "station_id": "ST_BD_GHANDI",
+        "voisin": "Bd Ghandi",
+        "relation": "CONNECTED_TO",
+        "distance_km": 0.574
+      },
+      {
+        "station_id": "ST_CITE_DE_LA_CULTURE",
+        "voisin": "Cité de la Culture",
+        "relation": "CONNECTED_TO",
+        "distance_km": 0.671
+      },
+      {
+        "station_id": "ST_LES_HOPITAUX",
+        "voisin": "Les Hôpitaux",
+        "relation": "CONNECTED_TO",
+        "distance_km": 0.878
+      },
+      {
+        "station_id": "ST_MEKKA",
+        "voisin": "Mekka",
+        "relation": "CONNECTED_TO",
+        "distance_km": 1.021
+      },
+      {
+        "station_id": "ST_RIVIERA",
+        "voisin": "Riviera",
+        "relation": "CONNECTED_TO",
+        "distance_km": 1.05
+      },
+      {
+        "station_id": "ST_ANOUAL",
+        "voisin": "Anoual",
+        "relation": "NEXT_TO",
+        "distance_km": 2.191
+      },
+      {
+        "station_id": "ST_EL_FIDA",
+        "voisin": "El Fida",
+        "relation": "NEXT_TO",
+        "distance_km": 3.385
+      }
+    ]
+  },
+  "q3_top_centralite_degre": {
+    "titre": "Q3 — Top 15 des stations les plus centrales (degré)",
+    "cypher": "MATCH (s:Station)-[r:NEXT_TO|CONNECTED_TO]->(:Station)\n        WITH s, count(r) AS degre_sortant\n        MATCH (s)-[:BELONGS_TO]->(l:Ligne)\n        RETURN s.station_id AS station_id, s.nom AS station, s.quartier AS quartier,\n               collect(DISTINCT l.ligne_id) AS lignes, degre_sortant\n        ORDER BY degre_sortant DESC\n        LIMIT 15",
+    "data": [
+      {
+        "station_id": "ST_PLACE_NATIONS_UNIES",
+        "station": "Place Nations Unies",
+        "quartier": "Centre-Ville",
+        "lignes": [
+          "T1",
+          "T3"
+        ],
+        "degre_sortant": 14
+      },
+      {
+        "station_id": "ST_PLACE_MOHAMMED_V",
+        "station": "Place Mohammed V",
+        "quartier": "Centre-Ville",
+        "lignes": [
+          "T1"
+        ],
+        "degre_sortant": 12
+      },
+      {
+        "station_id": "ST_MARCHE_CENTRAL",
+        "station": "Marché Central",
+        "quartier": "Centre-Ville",
+        "lignes": [
+          "T1"
+        ],
+        "degre_sortant": 12
+      },
+      {
+        "station_id": "ST_PLACE_DE_LA_VICTOIRE",
+        "station": "Place de la Victoire",
+        "quartier": "Mers Sultan",
+        "lignes": [
+          "T3",
+          "T4"
+        ],
+        "degre_sortant": 12
+      },
+      {
+        "station_id": "ST_MOHAMMED_DIOURI",
+        "station": "Mohammed Diouri",
+        "quartier": "Centre-Ville",
+        "lignes": [
+          "T1"
+        ],
+        "degre_sortant": 12
+      },
+      {
+        "station_id": "ST_BD_MOHAMMED_VI",
+        "station": "Bd Mohammed VI",
+        "quartier": "Mers Sultan",
+        "lignes": [
+          "T3"
+        ],
+        "degre_sortant": 12
+      },
+      {
+        "station_id": "ST_MERS_SULTAN",
+        "station": "Mers Sultan",
+        "quartier": "Mers Sultan",
+        "lignes": [
+          "T4"
+        ],
+        "degre_sortant": 11
+      },
+      {
+        "station_id": "ST_HASSAN_II",
+        "station": "Hassan II",
+        "quartier": "Gauthier",
+        "lignes": [
+          "T1"
+        ],
+        "degre_sortant": 11
+      },
+      {
+        "station_id": "ST_LES_HOPITAUX",
+        "station": "Les Hôpitaux",
+        "quartier": "Quartier des Hôpitaux",
+        "lignes": [
+          "T1"
+        ],
+        "degre_sortant": 11
+      },
+      {
+        "station_id": "ST_ABDELMOUMEN",
+        "station": "Abdelmoumen",
+        "quartier": "Maârif",
+        "lignes": [
+          "T2",
+          "T1"
+        ],
+        "degre_sortant": 11
+      },
+      {
+        "station_id": "ST_LA_RESISTANCE",
+        "station": "La Résistance",
+        "quartier": "Centre-Ville",
+        "lignes": [
+          "T1"
+        ],
+        "degre_sortant": 11
+      },
+      {
+        "station_id": "ST_BD_GHANDI",
+        "station": "Bd Ghandi",
+        "quartier": "Maârif",
+        "lignes": [
+          "T2"
+        ],
+        "degre_sortant": 11
+      },
+      {
+        "station_id": "ST_PLACE_AL_YASSIR",
+        "station": "Place Al Yassir",
+        "quartier": "Belvédère",
+        "lignes": [
+          "T1"
+        ],
+        "degre_sortant": 10
+      },
+      {
+        "station_id": "ST_FACULTE_DE_MEDECINE",
+        "station": "Faculté de Médecine",
+        "quartier": "Quartier des Hôpitaux",
+        "lignes": [
+          "T1"
+        ],
+        "degre_sortant": 10
+      },
+      {
+        "station_id": "ST_HOPITAL_MOHAMMED_V",
+        "station": "Hôpital Mohammed V",
+        "quartier": "Hay Mohammadi",
+        "lignes": [
+          "T2"
+        ],
+        "degre_sortant": 10
+      }
+    ]
+  },
+  "q4_plus_court_chemin": {
+    "titre": "Q4 — Plus court chemin Gare Casa Port -> Lissasfa",
+    "cypher": "MATCH (start:Station {station_id: 'ST_GARE_CASA_PORT'}),\n              (end:Station {station_id: 'ST_LISSASFA'}),\n              p = shortestPath((start)-[:NEXT_TO|CONNECTED_TO*..40]-(end))\n        RETURN [n IN nodes(p) | n.nom] AS stations_chemin,\n               length(p) AS nombre_sauts",
+    "data": [
+      {
+        "stations_chemin": [
+          "Gare Casa Port",
+          "Mohammed Diouri",
+          "Place Mohammed V",
+          "Faculté de Médecine",
+          "Bachkou",
+          "Omar Al Khiam",
+          "Sidi Maârouf",
+          "Lissasfa"
+        ],
+        "nombre_sauts": 7
+      }
+    ]
+  },
+  "q5_perturbations_actives": {
+    "titre": "Q5 — Stations et lignes affectées par les perturbations actives",
+    "cypher": "MATCH (p:Perturbation {statut: 'active'})-[:AFFECTS]->(cible)\n        RETURN p.perturbation_id AS perturbation_id, p.titre AS titre, p.gravite AS gravite,\n               labels(cible) AS type_cible, coalesce(cible.nom, cible.ligne_id) AS cible_nom",
+    "data": [
+      {
+        "perturbation_id": "PRT_001",
+        "titre": "Incident voyageur — T1",
+        "gravite": "moyenne",
+        "type_cible": [
+          "Station"
+        ],
+        "cible_nom": "Place Nations Unies"
+      },
+      {
+        "perturbation_id": "PRT_001",
+        "titre": "Incident voyageur — T1",
+        "gravite": "moyenne",
+        "type_cible": [
+          "Ligne"
+        ],
+        "cible_nom": "Tramway T1 — Sidi Moumen ↔ Lissasfa"
+      },
+      {
+        "perturbation_id": "PRT_002",
+        "titre": "Coupure d'alimentation électrique — T2",
+        "gravite": "critique",
+        "type_cible": [
+          "Ligne"
+        ],
+        "cible_nom": "Tramway T2 — Ain Diab Plage ↔ Sidi Bernoussi"
+      },
+      {
+        "perturbation_id": "PRT_002",
+        "titre": "Coupure d'alimentation électrique — T2",
+        "gravite": "critique",
+        "type_cible": [
+          "Station"
+        ],
+        "cible_nom": "Abdelmoumen"
+      },
+      {
+        "perturbation_id": "PRT_002",
+        "titre": "Coupure d'alimentation électrique — T2",
+        "gravite": "critique",
+        "type_cible": [
+          "Station"
+        ],
+        "cible_nom": "Place Sraghna"
+      },
+      {
+        "perturbation_id": "PRT_002",
+        "titre": "Coupure d'alimentation électrique — T2",
+        "gravite": "critique",
+        "type_cible": [
+          "Station"
+        ],
+        "cible_nom": "Derb Sultan"
+      },
+      {
+        "perturbation_id": "PRT_002",
+        "titre": "Coupure d'alimentation électrique — T2",
+        "gravite": "critique",
+        "type_cible": [
+          "Station"
+        ],
+        "cible_nom": "Préfecture Ain Sebaa"
+      },
+      {
+        "perturbation_id": "PRT_003",
+        "titre": "Accident tiers sur plateforme — T3",
+        "gravite": "haute",
+        "type_cible": [
+          "Station"
+        ],
+        "cible_nom": "Place Nations Unies"
+      },
+      {
+        "perturbation_id": "PRT_003",
+        "titre": "Accident tiers sur plateforme — T3",
+        "gravite": "haute",
+        "type_cible": [
+          "Station"
+        ],
+        "cible_nom": "Garage Allal"
+      },
+      {
+        "perturbation_id": "PRT_003",
+        "titre": "Accident tiers sur plateforme — T3",
+        "gravite": "haute",
+        "type_cible": [
+          "Station"
+        ],
+        "cible_nom": "Gare Casa Port"
+      },
+      {
+        "perturbation_id": "PRT_003",
+        "titre": "Accident tiers sur plateforme — T3",
+        "gravite": "haute",
+        "type_cible": [
+          "Station"
+        ],
+        "cible_nom": "Derb Sultan"
+      },
+      {
+        "perturbation_id": "PRT_003",
+        "titre": "Accident tiers sur plateforme — T3",
+        "gravite": "haute",
+        "type_cible": [
+          "Ligne"
+        ],
+        "cible_nom": "Tramway T3 — Gare Casa Port ↔ Hay El Wahda"
+      },
+      {
+        "perturbation_id": "PRT_004",
+        "titre": "Travaux de voirie — T4",
+        "gravite": "moyenne",
+        "type_cible": [
+          "Station"
+        ],
+        "cible_nom": "Hay Moulay Rachid"
+      },
+      {
+        "perturbation_id": "PRT_004",
+        "titre": "Travaux de voirie — T4",
+        "gravite": "moyenne",
+        "type_cible": [
+          "Station"
+        ],
+        "cible_nom": "Campus Moulay Rachid"
+      },
+      {
+        "perturbation_id": "PRT_004",
+        "titre": "Travaux de voirie — T4",
+        "gravite": "moyenne",
+        "type_cible": [
+          "Ligne"
+        ],
+        "cible_nom": "Tramway T4 — Parc Ligue Arabe ↔ Mohammed Erradi"
+      },
+      {
+        "perturbation_id": "PRT_005",
+        "titre": "Incident technique rame — BW1",
+        "gravite": "haute",
+        "type_cible": [
+          "Ligne"
+        ],
+        "cible_nom": "Busway BW1 — Omar Al Khiam ↔ Salmia"
+      },
+      {
+        "perturbation_id": "PRT_005",
+        "titre": "Incident technique rame — BW1",
+        "gravite": "haute",
+        "type_cible": [
+          "Station"
+        ],
+        "cible_nom": "Omar Al Khiam"
+      },
+      {
+        "perturbation_id": "PRT_005",
+        "titre": "Incident technique rame — BW1",
+        "gravite": "haute",
+        "type_cible": [
+          "Station"
+        ],
+        "cible_nom": "Ain Chock"
+      },
+      {
+        "perturbation_id": "PRT_006",
+        "titre": "Incident technique rame — BW2",
+        "gravite": "haute",
+        "type_cible": [
+          "Ligne"
+        ],
+        "cible_nom": "Busway BW2 — Errahma ↔ Oulad Azzouz / Sidi Maârouf"
+      },
+      {
+        "perturbation_id": "PRT_006",
+        "titre": "Incident technique rame — BW2",
+        "gravite": "haute",
+        "type_cible": [
+          "Station"
+        ],
+        "cible_nom": "Errahma Sud"
+      },
+      {
+        "perturbation_id": "PRT_006",
+        "titre": "Incident technique rame — BW2",
+        "gravite": "haute",
+        "type_cible": [
+          "Station"
+        ],
+        "cible_nom": "Sidi Maârouf"
+      },
+      {
+        "perturbation_id": "PRT_007",
+        "titre": "Accident tiers sur plateforme — T1",
+        "gravite": "haute",
+        "type_cible": [
+          "Ligne"
+        ],
+        "cible_nom": "Tramway T1 — Sidi Moumen ↔ Lissasfa"
+      },
+      {
+        "perturbation_id": "PRT_007",
+        "titre": "Accident tiers sur plateforme — T1",
+        "gravite": "haute",
+        "type_cible": [
+          "Station"
+        ],
+        "cible_nom": "Hay Raja"
+      },
+      {
+        "perturbation_id": "PRT_008",
+        "titre": "Coupure d'alimentation électrique — T2",
+        "gravite": "critique",
+        "type_cible": [
+          "Station"
+        ],
+        "cible_nom": "Aéropole"
+      },
+      {
+        "perturbation_id": "PRT_008",
+        "titre": "Coupure d'alimentation électrique — T2",
+        "gravite": "critique",
+        "type_cible": [
+          "Ligne"
+        ],
+        "cible_nom": "Tramway T2 — Ain Diab Plage ↔ Sidi Bernoussi"
+      },
+      {
+        "perturbation_id": "PRT_008",
+        "titre": "Coupure d'alimentation électrique — T2",
+        "gravite": "critique",
+        "type_cible": [
+          "Station"
+        ],
+        "cible_nom": "Sidi Bernoussi"
+      },
+      {
+        "perturbation_id": "PRT_008",
+        "titre": "Coupure d'alimentation électrique — T2",
+        "gravite": "critique",
+        "type_cible": [
+          "Station"
+        ],
+        "cible_nom": "Place Sraghna"
+      }
+    ]
+  },
+  "q6_connexions_intermodales": {
+    "titre": "Q6 — Connexions intermodales Tramway ↔ Busway",
+    "cypher": "MATCH (s1:Station)-[:SERVED_BY]->(:ModeTransport {nom: 'Tramway'}),\n              (s2:Station)-[:SERVED_BY]->(:ModeTransport {nom: 'Busway'})\n        WHERE s1 = s2 OR (s1)-[:CONNECTED_TO]->(s2)\n        RETURN DISTINCT s1.nom AS station_tramway, s2.nom AS station_busway,\n               CASE WHEN s1 = s2 THEN 'Pole_Commun' ELSE 'Proximite_Pietonne' END AS type_connexion\n        LIMIT 25",
+    "data": [
+      {
+        "station_tramway": "Hay Hassani",
+        "station_busway": "Hay Hassani",
+        "type_connexion": "Pole_Commun"
+      },
+      {
+        "station_tramway": "Lissasfa",
+        "station_busway": "Lissasfa",
+        "type_connexion": "Pole_Commun"
+      },
+      {
+        "station_tramway": "Lido",
+        "station_busway": "Hay Hassani",
+        "type_connexion": "Proximite_Pietonne"
+      },
+      {
+        "station_tramway": "Zénith",
+        "station_busway": "Cité de l'Air",
+        "type_connexion": "Proximite_Pietonne"
+      },
+      {
+        "station_tramway": "Zénith",
+        "station_busway": "Sidi Maârouf",
+        "type_connexion": "Proximite_Pietonne"
+      },
+      {
+        "station_tramway": "Cité de l'Air",
+        "station_busway": "Cité de l'Air",
+        "type_connexion": "Pole_Commun"
+      },
+      {
+        "station_tramway": "Cité de l'Air",
+        "station_busway": "Sidi Maârouf",
+        "type_connexion": "Proximite_Pietonne"
+      },
+      {
+        "station_tramway": "Facultés",
+        "station_busway": "Cité de l'Air",
+        "type_connexion": "Proximite_Pietonne"
+      },
+      {
+        "station_tramway": "Facultés",
+        "station_busway": "Sidi Maârouf",
+        "type_connexion": "Proximite_Pietonne"
+      },
+      {
+        "station_tramway": "Mekka",
+        "station_busway": "El Hajeb",
+        "type_connexion": "Proximite_Pietonne"
+      },
+      {
+        "station_tramway": "Mekka",
+        "station_busway": "Omar Al Khiam",
+        "type_connexion": "Proximite_Pietonne"
+      },
+      {
+        "station_tramway": "Université Hassan II",
+        "station_busway": "Lissasfa",
+        "type_connexion": "Proximite_Pietonne"
+      },
+      {
+        "station_tramway": "Panoramique",
+        "station_busway": "El Hajeb",
+        "type_connexion": "Proximite_Pietonne"
+      },
+      {
+        "station_tramway": "Panoramique",
+        "station_busway": "Omar Al Khiam",
+        "type_connexion": "Proximite_Pietonne"
+      },
+      {
+        "station_tramway": "Sidi Abderrahmane",
+        "station_busway": "Hay Hassani",
+        "type_connexion": "Proximite_Pietonne"
+      },
+      {
+        "station_tramway": "Gare de l'Oasis",
+        "station_busway": "Laymoune",
+        "type_connexion": "Proximite_Pietonne"
+      },
+      {
+        "station_tramway": "Gare de l'Oasis",
+        "station_busway": "El Hajeb",
+        "type_connexion": "Proximite_Pietonne"
+      },
+      {
+        "station_tramway": "Gare de l'Oasis",
+        "station_busway": "Omar Al Khiam",
+        "type_connexion": "Proximite_Pietonne"
+      },
+      {
+        "station_tramway": "Bachkou",
+        "station_busway": "Omar Al Khiam",
+        "type_connexion": "Proximite_Pietonne"
+      },
+      {
+        "station_tramway": "Technopark",
+        "station_busway": "El Hajeb",
+        "type_connexion": "Proximite_Pietonne"
+      },
+      {
+        "station_tramway": "Technopark",
+        "station_busway": "Sidi Maârouf",
+        "type_connexion": "Proximite_Pietonne"
+      },
+      {
+        "station_tramway": "Technopark",
+        "station_busway": "Omar Al Khiam",
+        "type_connexion": "Proximite_Pietonne"
+      },
+      {
+        "station_tramway": "Littoral",
+        "station_busway": "Hay Hassani",
+        "type_connexion": "Proximite_Pietonne"
+      }
+    ]
+  },
+  "q7_connectivite_globale": {
+    "titre": "Q7 — Métriques globales de connectivité du réseau",
+    "cypher": "MATCH (s:Station)\n        OPTIONAL MATCH (s)-[r:NEXT_TO|CONNECTED_TO]->(:Station)\n        WITH s, count(r) AS deg\n        RETURN count(s) AS total_stations,\n               round(avg(deg), 2) AS degre_moyen,\n               max(deg) AS degre_max,\n               min(deg) AS degre_min",
+    "data": [
+      {
+        "total_stations": 91,
+        "degre_moyen": 6.33,
+        "degre_max": 14,
+        "degre_min": 1
+      }
+    ]
+  },
+  "q8_stations_peripheriques": {
+    "titre": "Q8 — Stations périphériques ou faiblement connectées (degré <= 2)",
+    "cypher": "MATCH (s:Station)\n        OPTIONAL MATCH (s)-[r:NEXT_TO|CONNECTED_TO]->(:Station)\n        WITH s, count(r) AS deg\n        WHERE deg <= 2\n        RETURN s.station_id AS station_id, s.nom AS station, s.quartier AS quartier, deg\n        ORDER BY deg ASC, s.nom ASC",
+    "data": [
+      {
+        "station_id": "ST_SIDI_BERNOUSSI",
+        "station": "Sidi Bernoussi",
+        "quartier": "Sidi Bernoussi",
+        "deg": 1
+      },
+      {
+        "station_id": "ST_AIN_SEBAA",
+        "station": "Ain Sebaa",
+        "quartier": "Ain Sebaa",
+        "deg": 2
+      },
+      {
+        "station_id": "ST_AEROPOLE",
+        "station": "Aéropole",
+        "quartier": "Sidi Bernoussi",
+        "deg": 2
+      },
+      {
+        "station_id": "ST_ERRAHMA_CENTRE",
+        "station": "Errahma Centre",
+        "quartier": "Errahma",
+        "deg": 2
+      },
+      {
+        "station_id": "ST_HAY_EL_WAHDA",
+        "station": "Hay El Wahda",
+        "quartier": "Moulay Rachid",
+        "deg": 2
+      },
+      {
+        "station_id": "ST_MOHAMMED_ERRADI",
+        "station": "Mohammed Erradi",
+        "quartier": "Moulay Rachid",
+        "deg": 2
+      },
+      {
+        "station_id": "ST_SALMIA_2",
+        "station": "Salmia 2",
+        "quartier": "Salmia",
+        "deg": 2
+      },
+      {
+        "station_id": "ST_SIDI_MOUMEN",
+        "station": "Sidi Moumen",
+        "quartier": "Sidi Moumen",
+        "deg": 2
+      }
+    ]
+  },
+  "q9_alternatives_trajet": {
+    "titre": "Q9 — Itinéraires alternatifs Abdelmoumen -> Gare Casa Voyageurs",
+    "cypher": "MATCH p = (a:Station {station_id: 'ST_ABDELMOUMEN'})-[:NEXT_TO|CONNECTED_TO*1..8]->(b:Station {station_id: 'ST_GARE_CASA_VOYAGEURS'})\n        RETURN [n IN nodes(p) | n.nom] AS itineraire, length(p) AS sauts\n        ORDER BY sauts ASC\n        LIMIT 5",
+    "data": [
+      {
+        "itineraire": [
+          "Abdelmoumen",
+          "Faculté de Médecine",
+          "Place Mohammed V",
+          "Mers Sultan",
+          "Gare Casa Voyageurs"
+        ],
+        "sauts": 4
+      },
+      {
+        "itineraire": [
+          "Abdelmoumen",
+          "Les Hôpitaux",
+          "Parc de la Ligue Arabe",
+          "Mers Sultan",
+          "Gare Casa Voyageurs"
+        ],
+        "sauts": 4
+      },
+      {
+        "itineraire": [
+          "Abdelmoumen",
+          "Faculté de Médecine",
+          "Place Mohammed V",
+          "Mers Sultan",
+          "Gare Casa Voyageurs"
+        ],
+        "sauts": 4
+      },
+      {
+        "itineraire": [
+          "Abdelmoumen",
+          "Bd Ghandi",
+          "Place Mohammed V",
+          "Mers Sultan",
+          "Gare Casa Voyageurs"
+        ],
+        "sauts": 4
+      },
+      {
+        "itineraire": [
+          "Abdelmoumen",
+          "Les Hôpitaux",
+          "Place Nations Unies",
+          "La Résistance",
+          "Gare Casa Voyageurs"
+        ],
+        "sauts": 4
+      }
+    ]
+  },
+  "q10_zones_vulnerables": {
+    "titre": "Q10 — Pôles de correspondance vulnérables aux perturbations",
+    "cypher": "MATCH (p:Perturbation)-[:AFFECTS]->(s:Station {correspondance: true})\n        RETURN s.station_id AS station_id, s.nom AS station, s.quartier AS quartier,\n               count(p) AS nb_perturbations, collect(DISTINCT p.gravite) AS gravites\n        ORDER BY nb_perturbations DESC",
+    "data": [
+      {
+        "station_id": "ST_DERB_SULTAN",
+        "station": "Derb Sultan",
+        "quartier": "Derb Sultan",
+        "nb_perturbations": 4,
+        "gravites": [
+          "moyenne",
+          "haute",
+          "critique"
+        ]
+      },
+      {
+        "station_id": "ST_OMAR_AL_KHIAM",
+        "station": "Omar Al Khiam",
+        "quartier": "Beauséjour",
+        "nb_perturbations": 4,
+        "gravites": [
+          "moyenne",
+          "critique",
+          "haute"
+        ]
+      },
+      {
+        "station_id": "ST_GARE_CASA_VOYAGEURS",
+        "station": "Gare Casa Voyageurs",
+        "quartier": "Belvédère",
+        "nb_perturbations": 3,
+        "gravites": [
+          "haute",
+          "moyenne"
+        ]
+      },
+      {
+        "station_id": "ST_PLACE_NATIONS_UNIES",
+        "station": "Place Nations Unies",
+        "quartier": "Centre-Ville",
+        "nb_perturbations": 3,
+        "gravites": [
+          "haute",
+          "moyenne"
+        ]
+      },
+      {
+        "station_id": "ST_CITE_DE_L_AIR",
+        "station": "Cité de l'Air",
+        "quartier": "Sidi Maârouf",
+        "nb_perturbations": 2,
+        "gravites": [
+          "moyenne"
+        ]
+      },
+      {
+        "station_id": "ST_LISSASFA",
+        "station": "Lissasfa",
+        "quartier": "Lissasfa",
+        "nb_perturbations": 2,
+        "gravites": [
+          "moyenne",
+          "haute"
+        ]
+      },
+      {
+        "station_id": "ST_HAY_HASSANI",
+        "station": "Hay Hassani",
+        "quartier": "Hay Hassani",
+        "nb_perturbations": 2,
+        "gravites": [
+          "faible",
+          "moyenne"
+        ]
+      },
+      {
+        "station_id": "ST_PLACE_DE_LA_VICTOIRE",
+        "station": "Place de la Victoire",
+        "quartier": "Mers Sultan",
+        "nb_perturbations": 2,
+        "gravites": [
+          "moyenne"
+        ]
+      },
+      {
+        "station_id": "ST_ABDELMOUMEN",
+        "station": "Abdelmoumen",
+        "quartier": "Maârif",
+        "nb_perturbations": 1,
+        "gravites": [
+          "critique"
+        ]
+      }
+    ]
+  }
+}
