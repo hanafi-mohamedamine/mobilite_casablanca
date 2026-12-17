@@ -24,7 +24,6 @@ from src.graph_analysis import (
 from src.mongo_connection import get_collection_counts, get_mongo_client
 from src.mongo_queries import run_all_mongo_queries
 from src.neo4j_connection import get_graph_counts
-from src.performance import run_performance_report
 from src.perturbations_service import (
     add_perturbation,
     delete_perturbation,
@@ -805,17 +804,14 @@ elif page == "📊 Statistiques et analyses du réseau":
 elif page == "📘 À propos du service":
     st.title("📘 À propos de Mobilité Casablanca")
     st.markdown(
-        """
+        f"""
         ### Présentation du service
         **Mobilité Casablanca** vous permet de planifier vos déplacements sur les réseaux **Casa Tramway**
         (lignes T1, T2, T3, T4) et **Casa Busway** (lignes BW1, BW2), de consulter les correspondances,
         de suivre les perturbations en cours et d'évaluer la résilience du réseau urbain.
 
-        - **91 stations** et **6 lignes** structurantes modélisées.
+        - **{data['mongo_counts']['stations']} stations** et **{data['mongo_counts']['lignes']} lignes** structurantes modélisées.
         - **Calcul d'itinéraires intelligent** prenant en compte les correspondances en station et piétonnes.
         - **Suivi des perturbations** avec alerte automatique sur les trajets impactés.
         """
     )
-    if st.button("Vérifier les performances du moteur d'analyse"):
-        with st.spinner("Analyse des temps de réponse en cours..."):
-            st.json(run_performance_report())
