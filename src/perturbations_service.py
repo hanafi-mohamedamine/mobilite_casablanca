@@ -79,3 +79,114 @@ def add_perturbation(
     finally:
         mongo_client.close()
         neo4j_driver.close()
+
+
+def resolve_perturbation(perturbation_id: str) -> bool:
+    """Marque une perturbation comme résolue dans MongoDB et Neo4j."""
+    mongo_client = get_mongo_client()
+    neo4j_driver = get_neo4j_driver()
+    try:
+        db = mongo_client["mobilite_casablanca"]
+        res = db.perturbations.update_one(
+            {"perturbation_id": perturbation_id},
+            {"$set": {"statut": "resolue"}},
+        )
+        with neo4j_driver.session() as session:
+            session.run(
+                """
+                MATCH (pt:Perturbation {perturbation_id: $pid})
+                SET pt.statut = 'resolue'
+                """,
+                pid=perturbation_id,
+            )
+        return res.modified_count > 0
+    finally:
+        mongo_client.close()
+        neo4j_driver.close()
+
+
+def delete_perturbation(perturbation_id: str) -> bool:
+    """Supprime une perturbation de MongoDB et de Neo4j."""
+    mongo_client = get_mongo_client()
+    neo4j_driver = get_neo4j_driver()
+    try:
+        db = mongo_client["mobilite_casablanca"]
+        res = db.perturbations.delete_one({"perturbation_id": perturbation_id})
+        with neo4j_driver.session() as session:
+            session.run(
+                """
+                MATCH (pt:Perturbation {perturbation_id: $pid})
+                DETACH DELETE pt
+                """,
+                pid=perturbation_id,
+            )
+        return res.deleted_count > 0
+    finally:
+        mongo_client.close()
+        neo4j_driver.close()
+
+
+def update_perturbation(
+    perturbation_id: str,
+    titre: str,
+    type_incident: str,
+    gravite: str,
+    statut: str,
+    lignes_affectees: list[str],
+    stations_affectees: list[str],
+    duree_estimee_min: int,
+    impact_capacite_pct: int,
+) -> bool:
+    """Met à jour une perturbation existante dans MongoDB et Neo4j."""
+    if not lignes_affectees:
+        raise ValueError("Veuillez sélectionner au moins une ligne affectée.")
+    if not stations_affectees:
+        raise ValueError("Veuillez sélectionner au moins une station affectée.")
+
+    mongo_client = get_mongo_client()
+    neo4j_driver = get_neo4j_driver()
+    try:
+        db = mongo_client["mobilite_casablanca"]
+        updates = {
+            "titre": titre.strip() or f"{type_incident} — {', '.join(lignes_affectees)}",
+            "type": type_incident,
+            "gravite": gravite,
+            "statut": statut,
+            "lignes_affectees": lignes_affectees,
+            "stations_affectees": stations_affectees,
+            "duree_estimee_min": int(duree_estimee_min),
+            "impact_capacite_pct": int(impact_capacite_pct),
+        }
+        res = db.perturbations.update_one(
+            {"perturbation_id": perturbation_id},
+            {"$set": updates},
+        )
+        with neo4j_driver.session() as session:
+            session.run(
+                """
+                MATCH (pt:Perturbation {perturbation_id: $pid})
+                SET pt.titre = $u.titre,
+                    pt.type = $u.type,
+                    pt.gravite = $u.gravite,
+                    pt.statut = $u.statut,
+                    pt.duree_estimee_min = $u.duree_estimee_min,
+                    pt.impact_capacite_pct = $u.impact_capacite_pct
+                WITH pt
+                OPTIONAL MATCH (pt)-[old_r:AFFECTS]->()
+                DELETE old_r
+                WITH pt
+                UNWIND $u.lignes_affectees AS lid
+                MATCH (l:Ligne {ligne_id: lid})
+                MERGE (pt)-[:AFFECTS]->(l)
+                WITH pt
+                UNWIND $u.stations_affectees AS sid
+                MATCH (s:Station {station_id: sid})
+                MERGE (pt)-[:AFFECTS]->(s)
+                """,
+                pid=perturbation_id,
+                u=updates,
+            )
+        return res.matched_count > 0
+    finally:
+        mongo_client.close()
+        neo4j_driver.close()

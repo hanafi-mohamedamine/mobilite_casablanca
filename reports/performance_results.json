@@ -6,14 +6,14 @@
       "executionTimeMillis": 0,
       "totalDocsExamined": 900,
       "nReturned": 112,
-      "client_ms": 1.575
+      "client_ms": 2.535
     },
     "apres_index": {
       "plan": "FETCH -> IXSCAN",
       "executionTimeMillis": 2,
       "totalDocsExamined": 150,
       "nReturned": 112,
-      "client_ms": 3.009
+      "client_ms": 3.362
     },
     "index_actifs_trajets": [
       "_id_",
@@ -30,12 +30,12 @@
       "avant_index": {
         "operator_racine": "ProduceResults@neo4j",
         "total_db_hits": 188,
-        "result_available_after_ms": 24
+        "result_available_after_ms": 34
       },
       "apres_index": {
         "operator_racine": "ProduceResults@neo4j",
         "total_db_hits": 11,
-        "result_available_after_ms": 20
+        "result_available_after_ms": 23
       }
     },
     "explain_voisins_2_sauts": {
@@ -51,7 +51,7 @@
         }
       ],
       "total_db_hits": 355,
-      "result_available_after_ms": 5
+      "result_available_after_ms": 18
     }
   }
 }

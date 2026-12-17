@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 import sys
 from pathlib import Path
 
@@ -24,7 +25,12 @@ from src.mongo_connection import get_collection_counts, get_mongo_client
 from src.mongo_queries import run_all_mongo_queries
 from src.neo4j_connection import get_graph_counts
 from src.performance import run_performance_report
-from src.perturbations_service import add_perturbation
+from src.perturbations_service import (
+    add_perturbation,
+    delete_perturbation,
+    resolve_perturbation,
+    update_perturbation,
+)
 from src.route_planner import find_routes
 
 st.set_page_config(
@@ -506,18 +512,31 @@ elif page == "⚠️ Perturbations et résilience":
         f"{graph.nodes[nid]['nom']} ({nid})": nid
         for nid in sorted(graph.nodes(), key=lambda x: graph.nodes[x]["nom"])
     }
-    default_labels = [
-        lbl
-        for lbl, sid in station_options.items()
-        if sid in {"ST_ABDELMOUMEN", "ST_GARE_CASA_VOYAGEURS", "ST_PLACE_NATIONS_UNIES"}
+    sim_state_file = ROOT_DIR / "data" / "processed" / "simulation_state.json"
+    default_ids = ["ST_ABDELMOUMEN", "ST_GARE_CASA_VOYAGEURS", "ST_PLACE_NATIONS_UNIES"]
+
+    if sim_state_file.exists():
+        try:
+            saved_ids = json.loads(sim_state_file.read_text(encoding="utf-8"))
+        except Exception:
+            saved_ids = default_ids
+    else:
+        saved_ids = default_ids
+
+    saved_labels = [
+        lbl for lbl, sid in station_options.items() if sid in set(saved_ids)
     ]
+
     selected_labels = st.multiselect(
         "Stations fermées temporairement :",
         options=list(station_options.keys()),
-        default=default_labels,
+        default=saved_labels,
     )
+    selected_ids = [station_options[l] for l in selected_labels]
+    sim_state_file.write_text(json.dumps(selected_ids), encoding="utf-8")
+
     sim = analyze_connectivity_and_resilience(
-        graph, removed_station_ids=[station_options[l] for l in selected_labels]
+        graph, removed_station_ids=selected_ids
     )
     base, pert = sim["baseline"], sim["simulation_perturbation"]
 
@@ -527,7 +546,128 @@ elif page == "⚠️ Perturbations et résilience":
     c3.metric("Longueur moyenne (sauts)", pert["longueur_moyenne_chemin_sauts"])
 
     st.subheader("Perturbations actives sur le réseau")
-    st.dataframe(df_perturbations[df_perturbations["statut"] == "active"], use_container_width=True)
+    active_perts_df = df_perturbations[df_perturbations["statut"] == "active"]
+    st.dataframe(active_perts_df, use_container_width=True)
+
+    if not active_perts_df.empty:
+        st.markdown("#### 🛠️ Gérer une perturbation active")
+        pert_choices = {
+            f"{row['perturbation_id']} — {row['titre']} ({', '.join(row['lignes_affectees'])})": row["perturbation_id"]
+            for _, row in active_perts_df.iterrows()
+        }
+        c_sel, c_res, c_del = st.columns([2.2, 1, 1])
+        with c_sel:
+            selected_pert_lbl = st.selectbox(
+                "Sélectionner une perturbation :",
+                options=list(pert_choices.keys()),
+                key="manage_pert_select",
+            )
+            selected_pert_id = pert_choices[selected_pert_lbl]
+        with c_res:
+            st.markdown("<br/>", unsafe_allow_html=True)
+            if st.button("✅ Marquer comme résolue", use_container_width=True):
+                resolve_perturbation(selected_pert_id)
+                st.cache_data.clear()
+                st.success(f"Perturbation {selected_pert_id} marquée comme résolue.")
+                st.rerun()
+        with c_del:
+            st.markdown("<br/>", unsafe_allow_html=True)
+            if st.button("🗑️ Supprimer", use_container_width=True):
+                delete_perturbation(selected_pert_id)
+                st.cache_data.clear()
+                st.success(f"Perturbation {selected_pert_id} supprimée.")
+                st.rerun()
+
+        current_pert = active_perts_df[
+            active_perts_df["perturbation_id"] == selected_pert_id
+        ].iloc[0]
+        with st.expander(f"✏️ Modifier la perturbation {selected_pert_id}"):
+            with st.form(f"edit_pert_form_{selected_pert_id}"):
+                e_col1, e_col2 = st.columns(2)
+                incident_types = [
+                    "Incident technique rame",
+                    "Travaux de voirie",
+                    "Affluence exceptionnelle",
+                    "Coupure d'alimentation électrique",
+                    "Condition météorologique dégradée",
+                    "Incident voyageur",
+                    "Accident tiers sur plateforme",
+                ]
+                gravite_levels = ["faible", "moyenne", "haute", "critique"]
+                statut_levels = ["active", "resolue"]
+                with e_col1:
+                    e_titre = st.text_input("Titre", value=str(current_pert["titre"]))
+                    type_idx = (
+                        incident_types.index(current_pert["type"])
+                        if current_pert["type"] in incident_types
+                        else 0
+                    )
+                    e_type = st.selectbox("Type d'incident", incident_types, index=type_idx)
+                    grav_idx = (
+                        gravite_levels.index(current_pert["gravite"])
+                        if current_pert["gravite"] in gravite_levels
+                        else 1
+                    )
+                    e_gravite = st.selectbox("Gravité", gravite_levels, index=grav_idx)
+                    stat_idx = (
+                        statut_levels.index(current_pert["statut"])
+                        if current_pert["statut"] in statut_levels
+                        else 0
+                    )
+                    e_statut = st.selectbox("Statut", statut_levels, index=stat_idx)
+                with e_col2:
+                    all_lignes = [l["ligne_id"] for l in data["lignes"]]
+                    e_lignes = st.multiselect(
+                        "Ligne(s) affectée(s)",
+                        options=all_lignes,
+                        default=[l for l in current_pert["lignes_affectees"] if l in all_lignes],
+                    )
+                    st_id_to_lbl = {
+                        s["station_id"]: f"{s['nom']} ({s['station_id']})"
+                        for s in data["stations"]
+                    }
+                    st_lbl_to_id = {v: k for k, v in st_id_to_lbl.items()}
+                    e_stations_lbls = st.multiselect(
+                        "Station(s) affectée(s)",
+                        options=list(st_lbl_to_id.keys()),
+                        default=[
+                            st_id_to_lbl[sid]
+                            for sid in current_pert["stations_affectees"]
+                            if sid in st_id_to_lbl
+                        ],
+                    )
+                    e_duree = st.number_input(
+                        "Durée estimée (minutes)",
+                        min_value=5,
+                        max_value=720,
+                        value=int(current_pert["duree_estimee_min"]),
+                        step=5,
+                    )
+                    e_impact = st.slider(
+                        "Impact sur la capacité (%)",
+                        min_value=10,
+                        max_value=100,
+                        value=int(current_pert["impact_capacite_pct"]),
+                        step=5,
+                    )
+                if st.form_submit_button("💾 Enregistrer les modifications", type="primary"):
+                    if not e_lignes or not e_stations_lbls:
+                        st.error("Veuillez sélectionner au moins une ligne et une station affectée.")
+                    else:
+                        update_perturbation(
+                            perturbation_id=selected_pert_id,
+                            titre=e_titre,
+                            type_incident=e_type,
+                            gravite=e_gravite,
+                            statut=e_statut,
+                            lignes_affectees=e_lignes,
+                            stations_affectees=[st_lbl_to_id[lbl] for lbl in e_stations_lbls],
+                            duree_estimee_min=int(e_duree),
+                            impact_capacite_pct=int(e_impact),
+                        )
+                        st.cache_data.clear()
+                        st.success(f"Perturbation {selected_pert_id} mise à jour dans les deux bases.")
+                        st.rerun()
 
     st.markdown("---")
     st.subheader("➕ Signaler une nouvelle perturbation")

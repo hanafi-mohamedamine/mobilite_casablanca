@@ -133,8 +133,6 @@ def build_lines_and_stations() -> tuple[list[dict[str, Any]], list[dict[str, Any
             ],
             "stations": [
                 ("Ain Diab Plage", "Ain Diab"),
-                ("Syndicat", "Ain Diab"),
-                ("Lido", "Ain Diab"),
                 ("Littoral", "Ain Diab"),
                 ("Hay Hassani", "Hay Hassani"),
                 ("Sidi Abderrahmane", "Hay Hassani"),
