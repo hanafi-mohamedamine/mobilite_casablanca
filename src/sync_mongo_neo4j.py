@@ -160,6 +160,27 @@ def sync_all() -> dict[str, Any]:
                 edges=connected_edges,
             )
 
+            # 5b. Correspondance officielle BW1 <-> T3 à Al Qods / Boulevard Al Qods
+            session.run(
+                """
+                MATCH (a:Station {station_id: 'ST_AL_QODS'})
+                MATCH (b:Station {station_id: 'ST_BOULEVARD_AL_QODS'})
+                MATCH (t3:Ligne {ligne_id: 'T3'})
+                MATCH (bw1:Ligne {ligne_id: 'BW1'})
+                MATCH (mt:ModeTransport {nom: 'Tramway'})
+                MATCH (mb:ModeTransport {nom: 'Busway'})
+                SET a.correspondance = true, b.correspondance = true
+                MERGE (a)-[:BELONGS_TO]->(t3)
+                MERGE (a)-[:SERVED_BY]->(mt)
+                MERGE (b)-[:BELONGS_TO]->(bw1)
+                MERGE (b)-[:SERVED_BY]->(mb)
+                MERGE (a)-[r1:CONNECTED_TO]->(b)
+                SET r1.distance_km = 0.05, r1.type = 'correspondance_officielle'
+                MERGE (b)-[r2:CONNECTED_TO]->(a)
+                SET r2.distance_km = 0.05, r2.type = 'correspondance_officielle'
+                """
+            )
+
             # 6. Trajets + USES_LINE + STARTS_AT + ENDS_AT
             session.run(
                 """
