@@ -31,6 +31,7 @@ from src.perturbations_service import (
     update_perturbation,
 )
 from src.route_planner import find_routes
+from src.stations_service import add_station, delete_station, update_station
 
 st.set_page_config(
     page_title="Mobilité Casablanca — Recherche d'itinéraires",
@@ -483,6 +484,109 @@ elif page == "🚉 Informations stations et lignes":
             ],
             use_container_width=True,
         )
+
+        st.markdown("---")
+        st.markdown("#### 🛠️ Gérer une station existante")
+        all_ligne_ids = [l["ligne_id"] for l in data["lignes"]]
+        st_choices = {
+            f"{row['nom']} — {row['quartier']} ({row['station_id']})": row["station_id"]
+            for _, row in df_stations.sort_values("nom").iterrows()
+        }
+        c_st_sel, c_st_del = st.columns([3, 1])
+        with c_st_sel:
+            sel_st_lbl = st.selectbox(
+                "Sélectionner une station :",
+                options=list(st_choices.keys()),
+                key="manage_station_select",
+            )
+            sel_st_id = st_choices[sel_st_lbl]
+        with c_st_del:
+            st.markdown("<br/>", unsafe_allow_html=True)
+            if st.button("🗑️ Supprimer la station", use_container_width=True):
+                delete_station(sel_st_id)
+                st.cache_data.clear()
+                st.cache_resource.clear()
+                st.success(f"Station {sel_st_id} supprimée.")
+                st.rerun()
+
+        current_st = df_stations[df_stations["station_id"] == sel_st_id].iloc[0]
+        with st.expander(f"✏️ Modifier la station {current_st['nom']}"):
+            with st.form(f"edit_station_form_{sel_st_id}"):
+                es1, es2 = st.columns(2)
+                with es1:
+                    es_nom = st.text_input("Nom de la station", value=str(current_st["nom"]))
+                    es_quartier = st.text_input("Quartier", value=str(current_st["quartier"]))
+                    es_lignes = st.multiselect(
+                        "Ligne(s)",
+                        options=all_ligne_ids,
+                        default=[l for l in current_st["lignes"] if l in all_ligne_ids],
+                    )
+                with es2:
+                    es_lat = st.number_input("Latitude", value=float(current_st["latitude"]), format="%.6f")
+                    es_lon = st.number_input("Longitude", value=float(current_st["longitude"]), format="%.6f")
+                    es_freq = st.number_input(
+                        "Fréquentation estimée / jour",
+                        min_value=0,
+                        max_value=100000,
+                        value=int(current_st["frequentation_estimee_jour"]),
+                        step=100,
+                    )
+                    es_pmr = st.checkbox("Accessibilité PMR", value=bool(current_st["accessibilite_pmr"]))
+                if st.form_submit_button("💾 Enregistrer les modifications", type="primary"):
+                    if not es_nom.strip() or not es_quartier.strip() or not es_lignes:
+                        st.error("Veuillez renseigner le nom, le quartier et au moins une ligne.")
+                    else:
+                        update_station(
+                            station_id=sel_st_id,
+                            nom=es_nom,
+                            quartier=es_quartier,
+                            latitude=float(es_lat),
+                            longitude=float(es_lon),
+                            lignes=es_lignes,
+                            accessibilite_pmr=es_pmr,
+                            frequentation_estimee_jour=int(es_freq),
+                        )
+                        st.cache_data.clear()
+                        st.cache_resource.clear()
+                        st.success(f"Station {es_nom} mise à jour.")
+                        st.rerun()
+
+        st.markdown("---")
+        st.markdown("#### ➕ Ajouter une nouvelle station")
+        with st.form("add_station_form"):
+            as1, as2 = st.columns(2)
+            with as1:
+                as_nom = st.text_input("Nom de la station", placeholder="Ex : Maarif Centre")
+                as_quartier = st.text_input("Quartier", placeholder="Ex : Maârif")
+                as_lignes = st.multiselect("Ligne(s)", options=all_ligne_ids, default=["T1"])
+            with as2:
+                as_lat = st.number_input("Latitude", value=33.580000, format="%.6f")
+                as_lon = st.number_input("Longitude", value=-7.620000, format="%.6f")
+                as_freq = st.number_input(
+                    "Fréquentation estimée / jour",
+                    min_value=0,
+                    max_value=100000,
+                    value=3500,
+                    step=100,
+                )
+                as_pmr = st.checkbox("Accessibilité PMR", value=True)
+            if st.form_submit_button("Ajouter la station", type="primary"):
+                if not as_nom.strip() or not as_quartier.strip() or not as_lignes:
+                    st.error("Veuillez renseigner le nom, le quartier et au moins une ligne.")
+                else:
+                    created_st = add_station(
+                        nom=as_nom,
+                        quartier=as_quartier,
+                        latitude=float(as_lat),
+                        longitude=float(as_lon),
+                        lignes=as_lignes,
+                        accessibilite_pmr=as_pmr,
+                        frequentation_estimee_jour=int(as_freq),
+                    )
+                    st.cache_data.clear()
+                    st.cache_resource.clear()
+                    st.success(f"Station {created_st['nom']} ({created_st['station_id']}) ajoutée.")
+                    st.rerun()
 
 
 # ============================================================================
