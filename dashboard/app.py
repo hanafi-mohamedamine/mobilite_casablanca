@@ -531,7 +531,6 @@ elif page == "🚉 Informations stations et lignes":
                         value=int(current_st["frequentation_estimee_jour"]),
                         step=100,
                     )
-                    es_pmr = st.checkbox("Accessibilité PMR", value=bool(current_st["accessibilite_pmr"]))
                 if st.form_submit_button("💾 Enregistrer les modifications", type="primary"):
                     if not es_nom.strip() or not es_quartier.strip() or not es_lignes:
                         st.error("Veuillez renseigner le nom, le quartier et au moins une ligne.")
@@ -543,7 +542,7 @@ elif page == "🚉 Informations stations et lignes":
                             latitude=float(es_lat),
                             longitude=float(es_lon),
                             lignes=es_lignes,
-                            accessibilite_pmr=es_pmr,
+                            accessibilite_pmr=bool(current_st["accessibilite_pmr"]),
                             frequentation_estimee_jour=int(es_freq),
                         )
                         st.cache_data.clear()
@@ -569,7 +568,6 @@ elif page == "🚉 Informations stations et lignes":
                     value=3500,
                     step=100,
                 )
-                as_pmr = st.checkbox("Accessibilité PMR", value=True)
             if st.form_submit_button("Ajouter la station", type="primary"):
                 if not as_nom.strip() or not as_quartier.strip() or not as_lignes:
                     st.error("Veuillez renseigner le nom, le quartier et au moins une ligne.")
@@ -580,7 +578,7 @@ elif page == "🚉 Informations stations et lignes":
                         latitude=float(as_lat),
                         longitude=float(as_lon),
                         lignes=as_lignes,
-                        accessibilite_pmr=as_pmr,
+                        accessibilite_pmr=True,
                         frequentation_estimee_jour=int(as_freq),
                     )
                     st.cache_data.clear()
